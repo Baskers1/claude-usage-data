@@ -98,7 +98,6 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 475e331a,2026-11-11T13:21,Obsidian-second-brain,Graphify update and nightly-ingest check,graphify,opus,47,6162300,7.4422,0.0,2.935
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
-6a47bc96,2026-11-17T12:50,.jarvis-workspace,Self-introduction profile JSON,,opus,1,211202,1.0565,0.0,0.0
 923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
 e3c49a80,2026-11-18T03:30,.jarvis-workspace,Jarvis routine proposal from session logs,,opus,1,211529,1.0578,0.0,0.0
 a9e0d4af,2026-11-18T07:05,.jarvis-workspace,Introduction to Baskers from Dundee,,opus,1,212807,1.065,0.0,0.0
@@ -148,4 +147,5 @@ a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs
 bb1b9d95,2026-11-27T01:03,assistant,Resume from handoff,/autocompact /handoff-productivity:cs-handoff,opus,164,27475347,8.4563,0.0,0.0
 25437bb0,2026-11-27T10:05,assistant,Quentin: use messaging apps and other Mac apps,superpowers:brainstorming superpowers:writing-plans,opus,72,11645398,4.9176,0.0,0.2726
 c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac apps,context-handoff:handoff-resume context-handoff:handoff-save,opus,38,5282468,1.9337,0.0,0.0
-784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,14,2234726,1.1748,0.0,0.0
+784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,58,8659398,3.3648,0.0,0.0
+f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,9,1151253,1.0698,0.0,0.0
