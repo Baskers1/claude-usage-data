@@ -437,3 +437,5 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-11-30T00,.claude,opus,6,2611,7504,319745,3,0.1537
 2026-11-30T00,.claude,sonnet,52,8309,311455,1804384,26,1.0423
 2026-11-30T01,.claude,haiku,14,3381,4188,785524,7,0.0504
+2026-11-30T01,assistant,opus,86,48498,236274,9200556,40,3.9918
+2026-11-30T02,assistant,opus,44,11593,21433,5869471,20,1.5131
