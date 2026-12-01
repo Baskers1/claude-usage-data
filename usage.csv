@@ -455,3 +455,4 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-01T00,assistant,opus,106,34949,61219,15889139,53,4.1833
 2026-12-01T09,assistant,opus,26,11549,116271,1801747,13,1.1728
 2026-12-01T10,assistant,opus,14,2127,8613,1162252,7,0.3181
+2026-12-01T12,assistant,opus,12,2874,110966,806519,6,0.7737
