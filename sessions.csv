@@ -108,7 +108,6 @@ fc0865dc,2026-11-20T08:18,assistant,Resume from handoff,context-handoff:handoff-
 e9dc80cb,2026-11-20T09:41,assistant,Resume from handoff,/ponytail:ponytail,opus,19,2461220,1.2762,0.0,0.0
 8cd31110,2026-11-20T09:50,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,38,5807010,2.5283,0.0,0.0
 d1b9ab36,2026-11-20T14:16,assistant,Resume from handoff,superpowers:systematic-debugging context-handoff:handoff-save,opus,112,20834040,6.7273,0.0,0.0
-90070278,2026-11-20T16:27,assistant,btw: all of those clips are me talking just in different inf,superpowers:systematic-debugging,opus,21,3859957,1.0579,0.0,0.0
 c4b7b584,2026-11-20T17:35,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,51,9405793,3.3297,0.0,0.0
 c645003f,2026-11-20T23:34,assistant,Resume from handoff,/ponytail:ponytail context-handoff:handoff-save,opus,41,5620926,1.9479,0.0,0.0
 90ffb20b,2026-11-21T00:10,assistant,Resume from handoff,/ponytail:ponytail superpowers:brainstorming,opus,153,33330721,10.2884,0.0,0.3228
@@ -149,3 +148,4 @@ c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac ap
 f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,10,1286035,1.113,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,6.3287,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,Explore BagiBagi Z01 badge for Quentin,handoff:pickup superpowers:systematic-debugging,opus,201,44219043,13.3496,0.0,0.0
+300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.4909,0.0,0.0
