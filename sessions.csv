@@ -115,7 +115,6 @@ a014d10a,2026-11-21T20:19,assistant,Make Quentin reply faster,context-handoff:ha
 db40cf2f,2026-11-21T20:19,assistant,Resume from handoff,,opus,34,4682948,2.11,0.0,0.0
 4b5f49a3,2026-11-21T21:52,assistant,Resume from handoff,,opus,23,2849025,1.5027,0.0,0.0
 89e65832,2026-11-21T23:08,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,222,60345983,18.0082,0.0,0.4486
-ec33d94a,2026-11-22T03:00,.jarvis-workspace,Jarvis voice chat onboarding,,opus,1,212737,1.0644,0.0,0.0
 af427546,2026-11-22T08:28,.jarvis-workspace,Recent email correspondents and projects,,opus,4,886248,1.2987,0.0,0.0
 c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary,,opus,3,644700,1.1889,0.0,0.0
 9fd5372b,2026-11-22T09:14,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,107,16958895,5.3523,0.0,0.0
@@ -145,7 +144,8 @@ c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac ap
 784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,463,100897246,34.9823,0.0,2.4318
 f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,10,1286035,1.113,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,6.3287,0.0,0.0
-accc2e98,2026-11-30T15:51,assistant,Explore BagiBagi Z01 badge for Quentin,handoff:pickup superpowers:systematic-debugging,opus,306,69992104,23.8541,0.0,0.0
+accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,314,71351652,24.8178,0.0,0.0
 300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.4909,0.0,0.0
 b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,80,10288946,3.4211,0.0,0.0
 31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,71,9272835,2.6052,0.0,0.0
+6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,37,5109905,1.8044,0.0,0.0
