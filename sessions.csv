@@ -127,7 +127,6 @@ c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary
 01c14315,2026-11-22T16:02,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,405,72368654,22.4063,0.0,0.4519
 730ef99f,2026-11-22T18:05,.jarvis-workspace,Voice chat with Baskers,,opus,1,212962,1.065,0.0,0.0
 1e976cef,2026-11-22T21:23,Downloads,Image teardown,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,99,22061327,7.7323,0.0,0.0
-47ee9881,2026-11-23T03:30,.jarvis-workspace,Jarvis session transcript review,,opus,1,212211,1.0612,0.0,0.0
 c3bbbdfb,2026-11-23T07:05,.jarvis-workspace,Introductory voice chat with Baskers,,opus,1,212999,1.0654,0.0,0.0
 d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,4.7015,0.0,0.0
 ce37fee4,2026-11-23T14:36,.jarvis-workspace,Last 14 days email contacts,,opus,3,660659,1.2423,0.0,0.0
@@ -147,5 +146,6 @@ c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac ap
 784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,463,100897246,34.9823,0.0,2.4318
 f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,10,1286035,1.113,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,6.3287,0.0,0.0
-accc2e98,2026-11-30T15:51,assistant,Explore BagiBagi Z01 badge for Quentin,handoff:pickup superpowers:systematic-debugging,opus,290,66077947,21.6657,0.0,0.0
+accc2e98,2026-11-30T15:51,assistant,Explore BagiBagi Z01 badge for Quentin,handoff:pickup superpowers:systematic-debugging,opus,306,69992104,23.8541,0.0,0.0
 300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.4909,0.0,0.0
+b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,67,8311014,2.6679,0.0,0.0
