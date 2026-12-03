@@ -98,7 +98,6 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
 923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
-a9e0d4af,2026-11-18T07:05,.jarvis-workspace,Introduction to Baskers from Dundee,,opus,1,212807,1.065,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
 d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
@@ -149,3 +148,4 @@ b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adh
 6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,67,10035693,3.6672,0.0,0.0
 11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,64,9046700,3.2298,0.0,0.0
 ef86e048,2026-12-02T16:25,.claude,Setting up Hindsight next steps,context-handoff:handoff-save /understand-anything:understand-dashboar,opus,74,7488374,1.1073,0.0,0.0
+98faad00,2026-12-03T15:52,assistant,Quentin animation on z01 eBadge/phone,,opus,61,10634101,3.4989,0.0,0.0
