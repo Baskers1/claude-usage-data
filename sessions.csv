@@ -59,7 +59,7 @@ f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP crit
 6476a796,2026-10-28T16:06,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,8,530529,1.4349,1.4349,0.4534
 3a86c9db,2026-10-29T14:48,home,Claude telemetry,session-metrics:session-metrics /plugin,haiku,60,6511714,3.1861,0.0,0.0
 43ca4bbe,2026-10-30T00:36,.claude,Voicebox MCP server setup,/mcp,fable,19,1589296,1.8848,1.6305,0.0
-dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,101,18399115,9.4365,0.0,0.0
+dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,103,19034206,11.1589,0.0,0.0
 7a23d916,2026-10-30T15:38,dashboards-source,Dashboard status.json sync loop,/loop,opus,68,5787520,1.897,0.0,0.0
 3e60ed38,2026-10-30T22:34,dashboards-source,Baskers.net WCAG 2.2 AA audit,/effort /autocompact,opus,68,6839690,2.5395,0.0,0.0
 4dd48ad7,2026-10-31T11:22,.claude,session,/poster-design-studio:poster-design-stud,opus,28,2068712,1.3413,0.0,0.0
