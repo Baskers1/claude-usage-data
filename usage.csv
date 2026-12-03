@@ -481,3 +481,4 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-02T17,.claude,haiku,240,65694,818582,9797240,116,0.4297
 2026-12-02T17,.claude,opus,4,1428,138546,187394,2,0.7588
 2026-12-02T17,.claude,sonnet,12,2021,79181,361042,6,0.2543
+2026-12-02T23,Obsidian-second-brain,sonnet,10,1805,77965,223545,4,0.2353
