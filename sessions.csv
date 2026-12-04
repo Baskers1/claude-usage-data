@@ -63,7 +63,6 @@ dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsi
 7a23d916,2026-10-30T15:38,dashboards-source,Dashboard status.json sync loop,/loop,opus,68,5787520,1.897,0.0,0.0
 3e60ed38,2026-10-30T22:34,dashboards-source,Baskers.net WCAG 2.2 AA audit,/effort /autocompact,opus,68,6839690,2.5395,0.0,0.0
 4dd48ad7,2026-10-31T11:22,.claude,session,/poster-design-studio:poster-design-stud,opus,28,2068712,1.3413,0.0,0.0
-0d6c8b9e,2026-11-02T23:17,Obsidian,task,claude-obsidian:wiki-lint /claude-obsidian:wiki-ingest,opus,91,9308817,6.8191,1.4269,0.0
 af20eb96,2026-11-06T08:38,.claude,Prompts.chat self-hosting setup,/login,fable,12,822922,1.4272,1.2207,0.0
 d5408350,2026-11-06T09:22,dashboards-source,Repo efficiency review,ponytail:ponytail-audit,fable,142,14703959,15.6346,15.6346,10.6263
 4b90851a,2026-11-06T09:42,dashboards-efficiency,Run_ratings.sh and amm_watch.py rollback,/goal,opus,22,2399071,2.5339,0.0,0.0
@@ -98,6 +97,7 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
 923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
+a9e0d4af,2026-11-18T07:05,.jarvis-workspace,Introduction to Baskers from Dundee,,opus,1,212807,1.065,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
 d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
@@ -139,13 +139,13 @@ bb1b9d95,2026-11-27T01:03,assistant,Resume from handoff,/autocompact /handoff-pr
 25437bb0,2026-11-27T10:05,assistant,Quentin: use messaging apps and other Mac apps,superpowers:brainstorming superpowers:writing-plans,opus,72,11645398,4.9176,0.0,0.2726
 c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac apps,context-handoff:handoff-resume context-handoff:handoff-save,opus,38,5282468,1.9337,0.0,0.0
 784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,463,100897246,34.9823,0.0,2.4318
-f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,10,1286035,1.113,0.0,0.0
+f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,12,1623836,1.7942,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,6.3287,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,314,71351652,24.8178,0.0,0.0
 300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.4909,0.0,0.0
 b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,80,10288946,3.4211,0.0,0.0
 31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,71,9272835,2.6052,0.0,0.0
 6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,67,10035693,3.6672,0.0,0.0
-11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,64,9046700,3.2298,0.0,0.0
+11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,85,12165506,4.5648,0.0,0.0
 ef86e048,2026-12-02T16:25,.claude,Setting up Hindsight next steps,context-handoff:handoff-save /understand-anything:understand-dashboar,opus,74,7488374,1.1073,0.0,0.0
 98faad00,2026-12-03T15:52,assistant,Quentin animation on z01 eBadge/phone,,opus,116,21968353,8.2985,0.0,0.0
