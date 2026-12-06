@@ -167,7 +167,6 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-10-31T11,home,sonnet,44,8288,383410,2688172,22,1.5791
 2026-10-31T12,.claude,haiku,154,7997,146901,1076069,17,0.3314
 2026-11-01T13,home,haiku,63,2186,197026,267324,7,0.284
-2026-11-03T23,Obsidian,haiku,20,404,108312,0,2,0.1374
 2026-11-06T08,.claude,haiku,74,2586,126487,353415,8,0.2065
 2026-11-06T09,.claude,fable,10,1684,85859,252807,4,1.2207
 2026-11-06T09,dashboards-efficiency,opus,38,13834,154830,1696415,17,2.1619
@@ -489,3 +488,5 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-04T23,Obsidian-second-brain,sonnet,8,2109,48371,178896,4,0.1599
 2026-12-05T13,Obsidian-second-brain,sonnet,28,12821,76735,936484,14,0.4138
 2026-12-05T23,Obsidian-second-brain,sonnet,46,12062,73253,1536793,22,0.4575
+2026-12-06T07,.claude,haiku,4,698,94472,0,2,0.0122
+2026-12-06T07,.claude,sonnet,12,815,52799,306678,5,0.1708
