@@ -96,7 +96,6 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 475e331a,2026-11-11T13:21,Obsidian-second-brain,Graphify update and nightly-ingest check,graphify,opus,47,6162300,7.4422,0.0,2.935
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
-923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
 d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
@@ -121,7 +120,6 @@ c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary
 40e895c5,2026-11-22T15:41,Downloads,Image teardown,/teardown watch:watch,opus,200,45589548,17.0426,0.0,0.0
 01c14315,2026-11-22T16:02,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,405,72368654,22.4063,0.0,0.4519
 1e976cef,2026-11-22T21:23,Downloads,Image teardown,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,99,22061327,7.7323,0.0,0.0
-c3bbbdfb,2026-11-23T07:05,.jarvis-workspace,Introductory voice chat with Baskers,,opus,1,212999,1.0654,0.0,0.0
 d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,4.7015,0.0,0.0
 ce37fee4,2026-11-23T14:36,.jarvis-workspace,Last 14 days email contacts,,opus,3,660659,1.2423,0.0,0.0
 9954ce5c,2026-11-23T16:49,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,100,19602602,5.9799,0.0,0.0
@@ -138,14 +136,16 @@ bb1b9d95,2026-11-27T01:03,assistant,Resume from handoff,/autocompact /handoff-pr
 25437bb0,2026-11-27T10:05,assistant,Quentin: use messaging apps and other Mac apps,superpowers:brainstorming superpowers:writing-plans,opus,72,11645398,4.9176,0.0,0.2726
 c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac apps,context-handoff:handoff-resume context-handoff:handoff-save,opus,38,5282468,1.9337,0.0,0.0
 784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,463,100897246,34.9823,0.0,2.4318
-f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,26,3400146,3.0197,0.0,0.0
+f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936997,3.1691,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,6.3287,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,314,71351652,24.8178,0.0,0.0
 300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.4909,0.0,0.0
 b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,80,10288946,3.4211,0.0,0.0
 31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,71,9272835,2.6052,0.0,0.0
 6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,67,10035693,3.6672,0.0,0.0
-11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,103,14703550,5.7495,0.0,0.0
+11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,154,23142887,8.406,0.0,0.0
 ef86e048,2026-12-02T16:25,.claude,Setting up Hindsight next steps,context-handoff:handoff-save /understand-anything:understand-dashboar,opus,74,7488374,1.1073,0.0,0.0
 98faad00,2026-12-03T15:52,assistant,Quentin animation on z01 eBadge/phone,,opus,116,21968353,8.2985,0.0,0.0
 8e534878,2026-12-06T08:15,assistant,/be-more-ambitious:be-more-ambitious I love star gazing and,/be-more-ambitious:be-more-ambitious,opus,14,1870818,1.4871,0.0,0.0
+242c2342,2026-12-06T11:46,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,28,4080595,1.5854,0.0,0.0
+1cac7e13,2026-12-06T12:12,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,36,4960180,1.6679,0.0,0.0
