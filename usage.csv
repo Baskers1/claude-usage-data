@@ -499,3 +499,7 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-06T13,Obsidian-second-brain,sonnet,42,14166,104372,1898507,20,0.5925
 2026-12-06T23,Obsidian-second-brain,sonnet,8,1223,67416,162769,3,0.1971
 2026-12-07T13,Obsidian-second-brain,sonnet,26,10385,100035,1149622,12,0.469
+2026-12-07T22,assistant,opus,60,12927,105417,4011923,30,1.5882
+2026-12-07T23,Obsidian-second-brain,sonnet,40,13129,99104,1853514,20,0.5645
+2026-12-07T23,assistant,haiku,32,15756,314913,1157762,16,0.1184
+2026-12-07T23,assistant,opus,90,29269,82008,7415759,41,2.4789
