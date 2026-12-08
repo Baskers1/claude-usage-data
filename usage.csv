@@ -508,3 +508,4 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-08T00,.claude,opus,44,15156,77481,2002817,22,1.0913
 2026-12-08T00,assistant,opus,80,16147,26889,10686766,40,2.5951
 2026-12-08T13,Obsidian-second-brain,sonnet,16,4080,78711,513901,7,0.289
+2026-12-08T23,Obsidian-second-brain,sonnet,8,1171,67096,166766,3,0.1961
