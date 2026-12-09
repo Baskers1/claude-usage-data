@@ -52,6 +52,7 @@ acfa3839,2026-10-21T12:28,.claude,GitHub check,/ponytail:ponytail,haiku,67,67725
 d251d782,2026-10-21T23:14,.claude,Enabling cc-plugin-you-should-know builtin plugin,/plugin /reload-plugins,fable,19,2194238,2.6961,2.5628,0.0
 ae4f385c,2026-10-22T08:33,.claude,Graphify /graphify,/graphify,fable,130,24903144,28.4896,23.4455,6.0729
 bc7cdb83,2026-10-27T22:45,.claude,Claude Code telemetry collector,/graphify,fable,50,6611223,6.177,3.2653,1.4729
+5eb99887,2026-10-28T14:43,Obsidian-second-brain,Claude-obsidian vault scaffold commit,claude-obsidian:wiki,haiku,50,4422182,1.0863,0.0,0.0
 c7e9f219,2026-10-28T15:23,Obsidian-second-brain,Wiki-ingest for second-brain-articles.md,/agents claude-obsidian:wiki-ingest,opus,47,10135272,8.051,0.0,0.0
 f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP critiques,/effort,fable,10,566195,1.8592,1.8592,0.424
 1f6e8b89,2026-10-28T16:03,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,9,547010,1.8084,1.8084,0.3593
@@ -74,8 +75,6 @@ c06b0aee,2026-11-07T10:32,.claude,Graphify codebase queries,/graphify,haiku,100,
 cafbb538,2026-11-07T12:42,.claude,ai-second-brain skill clone,/plugin /reload-plugins,opus,36,3283200,2.4972,0.0,0.0
 a52c6489,2026-11-08T02:13,.claude,Remove playwright MCP server scope,/plugin /reload-plugins,opus,18,1904969,1.9187,0.0,0.0
 9211f009,2026-11-08T11:19,dashboards,Token doctor spend diagnosis,/token-doctor,opus,290,29219879,37.6329,0.0,32.2182
-f53d006c,2026-11-08T21:22,Obsidian,Wiki-ingest for Obsidian vault,/claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,65,5833478,3.1229,0.0,0.0
-6513dadd,2026-11-08T21:44,Obsidian,Obsidian CLI vault management,/reload-plugins /obsidian-cli,opus,25,1835125,1.3305,0.0,0.0
 f94bbbf6,2026-11-08T22:50,.claude,X-Wing teardown simulator,/reload-skills /reload-plugins,opus,18,2127027,3.7223,0.0,0.0
 c51c1128,2026-11-08T23:36,dashboards-source,handoff-xiahei,/ian-xiaohei-illustrations /anthropic-skills:session-wrap-up,sonnet,30,4581219,1.1591,0.0,0.0
 ab9e51d9,2026-11-08T23:39,.claude,Ian-xiaohei-illustrations repository,,opus,10,752081,1.1096,0.0,0.0
@@ -126,6 +125,7 @@ d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,conte
 8b4af204,2026-11-24T07:30,.jarvis-workspace,Email correspondents and follow-ups review,,opus,3,661019,1.236,0.0,0.0
 48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,2.896,0.0,0.0
 64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.5069,0.0,0.0
+dfec1eaa,2026-11-26T16:32,assistant,to resume Two items are still open: Quentin stopping when hi,/context-handoff:handoff-resume,opus,22,2770871,1.0679,0.0,0.0
 a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.5869,0.0,0.0
 76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,2.8076,0.0,0.0
 0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,1.7355,0.0,0.0
