@@ -80,7 +80,6 @@ c51c1128,2026-11-08T23:36,dashboards-source,handoff-xiahei,/ian-xiaohei-illustra
 ab9e51d9,2026-11-08T23:39,.claude,Ian-xiaohei-illustrations repository,,opus,10,752081,1.1096,0.0,0.0
 dd0c887e,2026-11-09T09:06,home,Linux VM for running repo tests,cua-sandboxes,opus,32,3149648,2.4358,0.0,0.0
 5c37a1e4,2026-11-09T17:02,home,Linux test VM on Mac,,opus,9,820628,1.1568,0.0,0.0
-b38abc0d,2026-11-10T00:45,Obsidian,run-wiki-lint-health-check,/claude-obsidian:wiki-lint /obsidian:json-canvas,opus,22,1879648,1.4577,0.0,0.0
 46b65e00,2026-11-10T08:23,Obsidian-second-brain,Graphify query: Done workflow to memory folder,,opus,63,7641879,5.6832,0.0,0.0
 a69bdae6,2026-11-10T16:31,Obsidian-second-brain,Routine-notes skipped deletion,superpowers:systematic-debugging,opus,31,3636904,3.3171,0.0,0.0
 a6931dcd,2026-11-10T17:03,Obsidian-second-brain,Done workflow to memory folder,graphify context-handoff:handoff-save,opus,261,38698736,42.8946,0.0,27.9543
@@ -117,6 +116,7 @@ c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary
 40e895c5,2026-11-22T15:41,Downloads,Image teardown,/teardown watch:watch,opus,200,45589548,17.0426,0.0,0.0
 01c14315,2026-11-22T16:02,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,405,72368654,22.4063,0.0,0.4519
 1e976cef,2026-11-22T21:23,Downloads,Image teardown,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,99,22061327,7.7323,0.0,0.0
+c3bbbdfb,2026-11-23T07:05,.jarvis-workspace,Introductory voice chat with Baskers,,opus,1,212999,1.0654,0.0,0.0
 d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,4.7015,0.0,0.0
 ce37fee4,2026-11-23T14:36,.jarvis-workspace,Last 14 days email contacts,,opus,3,660659,1.2423,0.0,0.0
 9954ce5c,2026-11-23T16:49,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,100,19602602,5.9799,0.0,0.0
