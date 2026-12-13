@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-9dfcd57c,2026-09-14T15:01,cowork-scratch,Visual explainer skill,anthropic-skills:docx dataviz,sonnet,18,2962585,1.1294,0.0,0.0
 720a8ed5,2026-09-21T14:44,.claude,Leonxlnx/taste-skill,/plugin /reload-plugins,sonnet,73,15275208,3.8935,0.0,0.0
 c4de4696,2026-09-27T15:29,.claude,Clone claude-playbook,/plugin /reload-plugins,opus,44,10290518,3.5819,0.0,0.0
 36556f02,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,44,10034062,4.6494,0.0,0.0
@@ -92,6 +91,7 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
 923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
+a9e0d4af,2026-11-18T07:05,.jarvis-workspace,Introduction to Baskers from Dundee,,opus,1,212807,1.065,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
 d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
