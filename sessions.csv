@@ -51,7 +51,6 @@ acfa3839,2026-10-21T12:28,.claude,GitHub check,/ponytail:ponytail,haiku,67,67725
 d251d782,2026-10-21T23:14,.claude,Enabling cc-plugin-you-should-know builtin plugin,/plugin /reload-plugins,fable,19,2194238,2.6961,2.5628,0.0
 ae4f385c,2026-10-22T08:33,.claude,Graphify /graphify,/graphify,fable,130,24903144,28.4896,23.4455,6.0729
 bc7cdb83,2026-10-27T22:45,.claude,Claude Code telemetry collector,/graphify,fable,50,6611223,6.177,3.2653,1.4729
-5eb99887,2026-10-28T14:43,Obsidian-second-brain,Claude-obsidian vault scaffold commit,claude-obsidian:wiki,haiku,50,4422182,1.0863,0.0,0.0
 c7e9f219,2026-10-28T15:23,Obsidian-second-brain,Wiki-ingest for second-brain-articles.md,/agents claude-obsidian:wiki-ingest,opus,47,10135272,8.051,0.0,0.0
 f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP critiques,/effort,fable,10,566195,1.8592,1.8592,0.424
 1f6e8b89,2026-10-28T16:03,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,9,547010,1.8084,1.8084,0.3593
@@ -147,5 +146,6 @@ dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,contex
 93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,78,15164827,5.4244,0.0,0.0
 325b4899,2026-12-16T08:55,assistant,E87 Ebadge Quentin integration,handoff:pickup,opus,23,2963155,1.1625,0.0,0.0
 e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,248,51693113,16.2698,0.0,0.0
-12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious,opus,44,7465748,3.1344,0.0,0.4212
-d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,,opus,38,5418460,1.9071,0.0,0.0
+12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious /handoff-productivity:cs-handoff,opus,84,15646199,5.6563,0.0,0.4212
+d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,7.9783,0.0,2.827
+e9fc0f1e,2026-12-16T16:37,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,context-handoff:handoff-resume,opus,32,4680363,1.8182,0.0,0.0
