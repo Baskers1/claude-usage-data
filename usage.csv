@@ -489,3 +489,5 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-14T13,Obsidian-second-brain,sonnet,32,12565,115259,1604278,14,0.5743
 2026-12-14T23,Obsidian-second-brain,sonnet,12,3524,70168,331689,5,0.2439
 2026-12-16T08,assistant,opus,58,7147,185210,3552879,29,1.7798
+2026-12-16T09,assistant,opus,178,34709,171052,14375972,88,4.4253
+2026-12-16T10,assistant,opus,18,4586,136669,2823139,9,1.3398
