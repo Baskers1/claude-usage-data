@@ -91,7 +91,6 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
 923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
-a9e0d4af,2026-11-18T07:05,.jarvis-workspace,Introduction to Baskers from Dundee,,opus,1,212807,1.065,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
 d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
@@ -148,4 +147,5 @@ ef86e048,2026-12-02T16:25,.claude,Setting up Hindsight next steps,context-handof
 1cac7e13,2026-12-06T12:12,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,37,5108916,1.707,0.0,0.0
 dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,context-handoff:handoff-save /be-more-ambitious:be-more-ambitious,opus,170,31281791,8.7752,0.0,1.3698
 67ff9365,2026-12-08T00:34,.claude,Wiki-ingest for Obsidian vault,/claude-obsidian:wiki-ingest,opus,26,2433373,1.1068,0.0,0.0
-93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,,opus,71,14244201,4.7449,0.0,0.0
+93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,78,15164827,5.4244,0.0,0.0
+325b4899,2026-12-16T08:55,assistant,E87 Ebadge Quentin integration,handoff:pickup,opus,22,2824668,1.1003,0.0,0.0

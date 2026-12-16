@@ -261,21 +261,10 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-11-13T11,Obsidian-second-brain,sonnet,2,289,52499,27190,1,0.1369
 2026-11-14T09,.claude,haiku,66,1799,131870,294706,7,0.2034
 2026-11-14T13,Obsidian-second-brain,haiku,4,6,125260,54380,2,0.0162
-2026-11-14T13,Obsidian-second-brain,sonnet,16,2446,378327,208706,7,0.9912
+2026-11-14T13,Obsidian-second-brain,sonnet,8,1668,316162,54380,4,0.8125
 2026-11-14T16,Obsidian-second-brain,haiku,6,1127,66306,210630,3,0.011
 2026-11-14T16,Obsidian-second-brain,opus,4,8994,126960,54380,2,0.8256
 2026-11-14T16,Obsidian-second-brain,sonnet,4,2028,109630,54380,2,0.2998
-2026-11-14T17,.jarvis-workspace,fable,8,144,71688,49132,4,0.7325
-2026-11-14T17,other,fable,4,8,87420,28100,2,0.8802
-2026-11-14T18,.jarvis-workspace,fable,4,22,16408,49132,2,0.1748
-2026-11-14T23,Obsidian-second-brain,sonnet,32,8722,87344,1207095,15,0.4264
-2026-11-15T03,.jarvis-workspace,opus,2,10,31055,0,1,0.1555
-2026-11-15T07,.jarvis-workspace,opus,2,329,43007,0,1,0.2216
-2026-11-15T13,.jarvis-workspace,haiku,4,803,39530,23935,2,0.0056
-2026-11-15T13,Obsidian-second-brain,sonnet,8,708,62498,156516,3,0.179
-2026-11-15T18,.jarvis-workspace,haiku,4,761,50192,23935,2,0.0069
-2026-11-15T23,Obsidian-second-brain,sonnet,4,196,57901,83457,2,0.1551
-2026-11-16T07,.jarvis-workspace,haiku,4,742,50191,23935,2,0.0069
 2026-11-16T13,Obsidian-second-brain,sonnet,10,766,61502,231420,4,0.1846
 2026-11-16T23,Obsidian-second-brain,sonnet,4,626,61170,83479,2,0.1675
 2026-11-17T11,.claude,haiku,36,6848,127699,1274488,16,0.0321
@@ -499,3 +488,4 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-14T09,.claude,opus,8,1745,58426,240546,4,0.3752
 2026-12-14T13,Obsidian-second-brain,sonnet,32,12565,115259,1604278,14,0.5743
 2026-12-14T23,Obsidian-second-brain,sonnet,12,3524,70168,331689,5,0.2439
+2026-12-16T08,assistant,opus,58,7147,185210,3552879,29,1.7798
