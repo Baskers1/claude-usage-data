@@ -90,7 +90,6 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 475e331a,2026-11-11T13:21,Obsidian-second-brain,Graphify update and nightly-ingest check,graphify,opus,47,6162300,7.4422,0.0,2.935
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
 f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
-923d4e1b,2026-11-17T18:05,.jarvis-workspace,Getting to know Baskers,,opus,1,212773,1.0656,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
 d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
@@ -122,7 +121,6 @@ d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,conte
 8b4af204,2026-11-24T07:30,.jarvis-workspace,Email correspondents and follow-ups review,,opus,3,661019,1.236,0.0,0.0
 48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,2.896,0.0,0.0
 64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.5069,0.0,0.0
-dfec1eaa,2026-11-26T16:32,assistant,to resume Two items are still open: Quentin stopping when hi,/context-handoff:handoff-resume,opus,22,2770871,1.0679,0.0,0.0
 a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.5869,0.0,0.0
 76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,2.8076,0.0,0.0
 0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,1.7355,0.0,0.0
@@ -148,4 +146,6 @@ dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,contex
 67ff9365,2026-12-08T00:34,.claude,Wiki-ingest for Obsidian vault,/claude-obsidian:wiki-ingest,opus,26,2433373,1.1068,0.0,0.0
 93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,78,15164827,5.4244,0.0,0.0
 325b4899,2026-12-16T08:55,assistant,E87 Ebadge Quentin integration,handoff:pickup,opus,23,2963155,1.1625,0.0,0.0
-e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,,opus,212,46061578,14.7689,0.0,0.0
+e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,248,51693113,16.2698,0.0,0.0
+12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious,opus,44,7465748,3.1344,0.0,0.4212
+d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,,opus,38,5418460,1.9071,0.0,0.0
