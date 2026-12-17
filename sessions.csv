@@ -139,13 +139,13 @@ b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adh
 1cac7e13,2026-12-06T12:12,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,37,5108916,1.707,0.0,0.0
 dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,context-handoff:handoff-save /be-more-ambitious:be-more-ambitious,opus,170,31281791,8.7752,0.0,1.3698
 93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,78,15164827,5.4244,0.0,0.0
-325b4899,2026-12-16T08:55,assistant,E87 Ebadge Quentin integration,handoff:pickup,opus,23,2963155,1.1625,0.0,0.0
 e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,248,51693113,16.2698,0.0,0.0
 12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious /handoff-productivity:cs-handoff,opus,84,15646199,5.6563,0.0,0.4212
 d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,7.9783,0.0,2.827
 e9fc0f1e,2026-12-16T16:37,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,context-handoff:handoff-resume,opus,95,13771540,5.6266,0.0,0.0
 4fe77044,2026-12-16T16:47,assistant,E87 Ebadge Quentin integration,/be-more-ambitious:be-more-ambitious context-handoff:handoff-save,opus,152,29178199,9.5195,0.0,2.9318
 482873af,2026-12-17T08:42,assistant,Artifact board session,superpowers:systematic-debugging context-handoff:handoff-save,opus,63,9924817,3.0883,0.0,0.0
-e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,44,6200896,2.9111,0.0,0.0
-011a2d98,2026-12-17T11:42,assistant,Phone Talk button stops Quentin mid-answer,,opus,31,4808549,1.8905,0.0,0.0
-9d2daf43,2026-12-17T12:04,assistant,Stopping Quentin cancels the iMac turn,,opus,17,2752045,1.4386,0.0,0.0
+e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,47,6595348,3.0204,0.0,0.0
+011a2d98,2026-12-17T11:42,assistant,Phone Talk button stops Quentin mid-answer,,opus,35,5492490,2.0585,0.0,0.0
+9d2daf43,2026-12-17T12:04,assistant,Stopping Quentin cancels the iMac turn,,opus,42,7382027,2.7367,0.0,0.0
+1dc0cd23,2026-12-17T12:28,assistant,Investigate slow web answers from Quentin,,opus,38,6745438,2.7719,0.0,0.0
