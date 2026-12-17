@@ -506,3 +506,4 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-17T11,assistant,opus,72,15631,307631,4989968,35,2.8491
 2026-12-17T12,assistant,opus,198,62825,334107,15926258,94,6.1131
 2026-12-17T13,Obsidian-second-brain,sonnet,12,2628,53494,306431,6,0.1907
+2026-12-17T13,assistant,opus,16,2310,4321,1612921,8,0.3905
