@@ -75,7 +75,6 @@ a52c6489,2026-11-08T02:13,.claude,Remove playwright MCP server scope,/plugin /re
 9211f009,2026-11-08T11:19,dashboards,Token doctor spend diagnosis,/token-doctor,opus,290,29219879,37.6329,0.0,32.2182
 f94bbbf6,2026-11-08T22:50,.claude,X-Wing teardown simulator,/reload-skills /reload-plugins,opus,18,2127027,3.7223,0.0,0.0
 c51c1128,2026-11-08T23:36,dashboards-source,handoff-xiahei,/ian-xiaohei-illustrations /anthropic-skills:session-wrap-up,sonnet,30,4581219,1.1591,0.0,0.0
-ab9e51d9,2026-11-08T23:39,.claude,Ian-xiaohei-illustrations repository,,opus,10,752081,1.1096,0.0,0.0
 dd0c887e,2026-11-09T09:06,home,Linux VM for running repo tests,cua-sandboxes,opus,32,3149648,2.4358,0.0,0.0
 5c37a1e4,2026-11-09T17:02,home,Linux test VM on Mac,,opus,9,820628,1.1568,0.0,0.0
 46b65e00,2026-11-10T08:23,Obsidian-second-brain,Graphify query: Done workflow to memory folder,,opus,63,7641879,5.6832,0.0,0.0
@@ -148,4 +147,5 @@ e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-prod
 d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,7.9783,0.0,2.827
 e9fc0f1e,2026-12-16T16:37,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,context-handoff:handoff-resume,opus,95,13771540,5.6266,0.0,0.0
 4fe77044,2026-12-16T16:47,assistant,E87 Ebadge Quentin integration,/be-more-ambitious:be-more-ambitious context-handoff:handoff-save,opus,152,29178199,9.5195,0.0,2.9318
-482873af,2026-12-17T08:42,assistant,Artifact board session,superpowers:systematic-debugging,opus,30,4162936,1.5085,0.0,0.0
+482873af,2026-12-17T08:42,assistant,Artifact board session,superpowers:systematic-debugging context-handoff:handoff-save,opus,63,9924817,3.0883,0.0,0.0
+e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,33,4578613,1.6255,0.0,0.0
