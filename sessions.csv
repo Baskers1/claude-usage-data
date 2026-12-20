@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-720a8ed5,2026-09-21T14:44,.claude,Leonxlnx/taste-skill,/plugin /reload-plugins,sonnet,73,15275208,3.8935,0.0,0.0
 c4de4696,2026-09-27T15:29,.claude,Clone claude-playbook,/plugin /reload-plugins,opus,44,10290518,3.5819,0.0,0.0
 36556f02,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,44,10034062,4.6494,0.0,0.0
 8a2f80b6,2026-09-28T14:46,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,2.2844,0.0,0.0
@@ -103,6 +102,7 @@ db40cf2f,2026-11-21T20:19,assistant,Resume from handoff,,opus,34,4682948,2.11,0.
 4b5f49a3,2026-11-21T21:52,assistant,Resume from handoff,,opus,23,2849025,1.5027,0.0,0.0
 89e65832,2026-11-21T23:08,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,222,60345983,18.0082,0.0,0.4486
 af427546,2026-11-22T08:28,.jarvis-workspace,Recent email correspondents and projects,,opus,4,886248,1.2987,0.0,0.0
+c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary,,opus,3,644700,1.1889,0.0,0.0
 9fd5372b,2026-11-22T09:14,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,107,16958895,5.3523,0.0,0.0
 218baada,2026-11-22T12:28,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,103,18170368,5.3211,0.0,0.0
 1a47bd7a,2026-11-22T15:03,assistant,Resume from handoff,context-handoff:handoff-resume context-handoff:handoff-save,opus,46,6833690,2.5694,0.0,0.0
