@@ -1,151 +1,151 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-c4de4696,2026-09-27T15:29,.claude,Clone claude-playbook,/plugin /reload-plugins,opus,44,10290518,3.5819,0.0,0.0
-36556f02,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,44,10034062,4.6494,0.0,0.0
-8a2f80b6,2026-09-28T14:46,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,2.2844,0.0,0.0
-7238e98d,2026-09-28T17:11,.claude,Create architecture documentation,,opus,8,2261122,1.8684,0.0,0.0
-cfb8384f,2026-09-28T17:45,.claude,Voicebox MCP HTTP configuration,,opus,3,788965,1.3424,0.0,0.0
-adda2dbd,2026-09-29T10:42,.claude,Unified hifi control LMS plugin,,opus,6,1681667,1.7441,0.0,0.0
-dedac00c,2026-09-29T14:18,.claude,Trim .claude/agents,/reload-plugins,opus,24,7687476,3.4312,0.0,0.0
-e89e6e7b,2026-09-29T16:04,.claude,Claim credit,/claim-credit /plugin,opus,16,5048009,3.9841,0.0,0.0
-38fce639,2026-09-30T12:58,.claude,Claude MCP list,,opus,5,1369359,1.4996,0.0,0.0
-17e3d964,2026-09-30T13:15,.claude,Playwright user agent check,,opus,5,1358977,1.4555,0.0,0.0
-b8083e8e,2026-09-30T13:24,.claude,pw-stealth.js get function default,,opus,3,812043,1.3304,0.0,0.0
-048d94d9,2026-09-30T13:32,.claude,Check user agent with Playwright,,opus,11,3025026,3.0152,0.0,0.0
-b2ab3073,2026-10-01T08:33,.claude,Deepcrawl installation,,opus,5,1352743,1.4709,0.0,0.0
-dd5a1116,2026-10-01T12:07,.claude,Agent-reach skills add,/plugin /agent-reach,opus,72,23316619,9.7477,0.0,0.0
-92110979,2026-10-02T18:36,.claude,Dashboard design skill installation,,opus,19,5793833,2.6805,0.0,0.0
-f99a2b49,2026-10-03T12:58,.claude,ai-os-maps-guide installation,,opus,4,1197738,1.6066,0.0,0.0
-f244b9c0,2026-10-04T09:57,.claude,Health-auto-export-server clone,,opus,10,2984009,1.9821,0.0,0.0
-287509e1,2026-10-04T10:12,.claude,Health auto export MCP server,,opus,14,4264531,2.258,0.0,0.0
-e7569562,2026-10-04T10:19,.claude,npm run build,/reload-plugins /plugin,opus,121,50437560,21.0306,0.0,0.0
-a145bf45,2026-10-07T09:50,.claude,Claude skills installation,/reload-plugins /reload-skills,opus,51,18512396,6.0055,0.0,0.0
-9f6d46b0,2026-10-07T10:52,.claude,cua.ai driver installation,/archcore:init /reload-skills,opus,23,7959677,3.4396,0.0,0.0
-46f26e40,2026-10-07T11:03,.claude,CUA driver,/reload-skills /reload-plugins,opus,21,7161650,3.0687,0.0,0.0
-5b57c8f4,2026-10-07T11:22,.claude,cua-driver call list_apps,,opus,35,12083473,9.1131,0.0,0.0
-33a01083,2026-10-08T12:13,.claude,Next steps,/plugin /doctor,opus,53,24084963,8.3526,0.0,0.0
-d2a6f815,2026-10-08T13:01,.claude,Laya-coreml GitHub repository,,opus,25,7318601,4.1752,0.0,0.0
-be1cca74,2026-10-09T09:23,.claude,Tavily agent setup skill,/plugin /reload-plugins,opus,11,6504127,4.2444,0.0,0.0
-a95a7499,2026-10-10T10:37,.claude,WCAG accessibility review agent,/agents schedule,opus,69,16850679,8.583,0.0,0.0
-f3932e2f,2026-10-10T19:39,.claude,Jev_doctor,/reload-plugins,opus,4,1147198,1.6262,0.0,0.0
-5db8830c,2026-10-10T19:46,.claude,Jev doctor,/plugin /reload-plugins,opus,6,1782149,2.9772,0.0,0.0
-fdd96d51,2026-10-10T20:33,.claude,Fast-jev-compaction repository,,opus,15,4392677,2.2379,0.0,0.0
-82e4fdf7,2026-10-10T20:50,.claude,JevDemo build script,/plugin /reload-plugins,opus,31,9276043,3.3307,0.0,0.0
-e59d907a,2026-10-10T21:55,.claude,Archcore:init deletion,,opus,11,3216789,1.9395,0.0,0.0
-2e1e9659,2026-10-10T22:01,.claude,Jev_doctor run,/plugin,opus,11,2921060,2.9332,0.0,0.0
-2c3f4d66,2026-10-10T22:34,Desktop-jev-router,,,opus,2,543637,1.2722,0.0,0.0
-e53961c1,2026-10-11T10:29,.claude,Repo creation completed,,opus,35,11206392,4.3673,0.0,0.0
-3df9a770,2026-10-11T10:56,.claude,Unused MCP servers disabling,,opus,19,5460516,2.7336,0.0,0.0
-8aadc0d5,2026-10-11T11:25,.claude,Diff plugin directory,/plugin plugin-authoring,opus,109,20549192,11.6776,0.0,0.0
-d69fe483,2026-10-12T08:24,.claude,TinyFish Claude Code connection,/plugin /reload-plugins,haiku,62,10482704,2.677,0.0,0.0
-e4813bb6,2026-10-13T13:40,.claude,Recommendation question,,fable,14,2284132,3.3251,2.7649,0.0
-12cda0ba,2026-10-13T16:49,.claude,Relay plugin dir,/plugin plugin-authoring,fable,52,10384451,10.3295,7.4925,0.0
-ed782a82,2026-10-14T22:41,.claude,Settings.json validation check,/rate-limit-options /plugin,haiku,76,13225198,5.7357,0.0,0.0
-78dd8df0,2026-10-15T22:14,.claude,Jevmem setup,/plugin /reload-plugins,opus,25,2686736,1.6573,0.0,0.0
-9628a021,2026-10-16T18:06,.claude,Open-meteo installation,/ponytail:ponytail-audit /plugin,opus,46,6313757,5.6201,0.0,0.0
-5168e22e,2026-10-16T23:10,.claude,Trigger update for task-prompt-ready,/reload-plugins,opus,13,1269979,2.7665,0.0,0.0
-59a9b34e,2026-10-18T02:01,.claude,Autocompact buffer,/plugin /huggingface-skills:huggingface-local-mo,opus,14,1928641,3.1623,0.0,0.0
-a759323d,2026-10-18T15:23,.claude,Markitdown-ocr installation,/plugin /reload-plugins,fable,24,2890007,3.1938,2.6293,0.0
-facaef41,2026-10-21T12:04,.claude,Review plugins,/claude-mem:babysit /claudinator,fable,36,4709096,4.8594,2.4237,0.0
-acfa3839,2026-10-21T12:28,.claude,GitHub check,/ponytail:ponytail,haiku,67,6772547,2.5071,0.0,0.0
-d251d782,2026-10-21T23:14,.claude,Enabling cc-plugin-you-should-know builtin plugin,/plugin /reload-plugins,fable,19,2194238,2.6961,2.5628,0.0
-ae4f385c,2026-10-22T08:33,.claude,Graphify /graphify,/graphify,fable,130,24903144,28.4896,23.4455,6.0729
-bc7cdb83,2026-10-27T22:45,.claude,Claude Code telemetry collector,/graphify,fable,50,6611223,6.177,3.2653,1.4729
-c7e9f219,2026-10-28T15:23,Obsidian-second-brain,Wiki-ingest for second-brain-articles.md,/agents claude-obsidian:wiki-ingest,opus,47,10135272,8.051,0.0,0.0
-f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP critiques,/effort,fable,10,566195,1.8592,1.8592,0.424
-1f6e8b89,2026-10-28T16:03,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,9,547010,1.8084,1.8084,0.3593
-6476a796,2026-10-28T16:06,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,8,530529,1.4349,1.4349,0.4534
-3a86c9db,2026-10-29T14:48,home,Claude telemetry,session-metrics:session-metrics /plugin,haiku,60,6511714,3.1861,0.0,0.0
-43ca4bbe,2026-10-30T00:36,.claude,Voicebox MCP server setup,/mcp,fable,19,1589296,1.8848,1.6305,0.0
-dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,103,19034206,11.1589,0.0,0.0
-7a23d916,2026-10-30T15:38,dashboards-source,Dashboard status.json sync loop,/loop,opus,68,5787520,1.897,0.0,0.0
-3e60ed38,2026-10-30T22:34,dashboards-source,Baskers.net WCAG 2.2 AA audit,/effort /autocompact,opus,68,6839690,2.5395,0.0,0.0
-4dd48ad7,2026-10-31T11:22,.claude,session,/poster-design-studio:poster-design-stud,opus,28,2068712,1.3413,0.0,0.0
-af20eb96,2026-11-06T08:38,.claude,Prompts.chat self-hosting setup,/login,fable,12,822922,1.4272,1.2207,0.0
-d5408350,2026-11-06T09:22,dashboards-source,Repo efficiency review,ponytail:ponytail-audit,fable,142,14703959,15.6346,15.6346,10.6263
-4b90851a,2026-11-06T09:42,dashboards-efficiency,Run_ratings.sh and amm_watch.py rollback,/goal,opus,22,2399071,2.5339,0.0,0.0
-3539ab6c,2026-11-06T10:31,dashboards-efficiency,,/goal,opus,41,4538488,3.8551,0.0,0.0
-2ba129ca,2026-11-06T11:02,dashboards-efficiency,Tayside shell DATA blob investigation,,fable,15,1416580,2.0759,2.0759,0.0
-861e0737,2026-11-06T11:42,dashboards,Npt-social fetch cache reuse audit,,opus,17,1824994,2.5984,0.0,0.0
-bdfc5336,2026-11-06T12:20,dashboards-npt22,Fetch_npt_social API cache scheduling,,opus,47,6349379,5.5714,0.0,0.0
-c06b0aee,2026-11-07T10:32,.claude,Graphify codebase queries,/graphify,haiku,100,13475098,5.0194,0.0,1.3268
-661a9b1a,2026-11-07T11:49,.claude,Motion-prompt library,motion-prompt,opus,128,27520444,27.0179,0.0,15.8756
-cafbb538,2026-11-07T12:42,.claude,ai-second-brain skill clone,/plugin /reload-plugins,opus,36,3283200,2.4972,0.0,0.0
-a52c6489,2026-11-08T02:13,.claude,Remove playwright MCP server scope,/plugin /reload-plugins,opus,18,1904969,1.9187,0.0,0.0
-9211f009,2026-11-08T11:19,dashboards,Token doctor spend diagnosis,/token-doctor,opus,290,29219879,37.6329,0.0,32.2182
-f94bbbf6,2026-11-08T22:50,.claude,X-Wing teardown simulator,/reload-skills /reload-plugins,opus,18,2127027,3.7223,0.0,0.0
-dd0c887e,2026-11-09T09:06,home,Linux VM for running repo tests,cua-sandboxes,opus,32,3149648,2.4358,0.0,0.0
-46b65e00,2026-11-10T08:23,Obsidian-second-brain,Graphify query: Done workflow to memory folder,,opus,63,7641879,5.6832,0.0,0.0
-a69bdae6,2026-11-10T16:31,Obsidian-second-brain,Routine-notes skipped deletion,superpowers:systematic-debugging,opus,31,3636904,3.3171,0.0,0.0
-a6931dcd,2026-11-10T17:03,Obsidian-second-brain,Done workflow to memory folder,graphify context-handoff:handoff-save,opus,261,38698736,42.8946,0.0,27.9543
-f8e8fa68,2026-11-10T23:45,Obsidian-second-brain,Graphify codebase graph,/graphify handoff-productivity:session-handoff,opus,192,26731961,22.6054,0.0,7.3392
-146256ba,2026-11-11T00:56,dashboards-source,Graphify codebase graph,/graphify,opus,11,1192355,1.3442,0.0,0.0
-3ec896ef,2026-11-11T08:50,dashboards,Graphify codebase graph,/graphify,opus,44,5538182,7.7388,0.0,4.2033
-aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase graph,/graphify handoff-productivity:cs-handoff-author,opus,167,26615528,21.0558,0.0,8.1308
-2138baec,2026-11-11T13:10,Obsidian-second-brain,Weekly vault check,,opus,50,5634209,3.5839,0.0,0.0
-475e331a,2026-11-11T13:21,Obsidian-second-brain,Graphify update and nightly-ingest check,graphify,opus,47,6162300,7.4422,0.0,2.935
-fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,11,1021212,1.2912,0.0,0.0
-f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,12,1108429,1.3917,0.0,0.0
-eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.1334,0.0,0.0
-0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.4244,0.0,0.0
-d72a13cb,2026-11-20T00:35,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,112,21715368,7.0274,0.0,0.8526
-fc0865dc,2026-11-20T08:18,assistant,Resume from handoff,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,99,18024860,5.4536,0.0,0.0
-87285dd2,2026-11-20T08:42,assistant,Add web search to Quentin,claude-api /handoff-productivity:cs-handoff,opus,86,21395057,6.3288,0.0,0.0
-e9dc80cb,2026-11-20T09:41,assistant,Resume from handoff,/ponytail:ponytail,opus,19,2461220,1.2762,0.0,0.0
-8cd31110,2026-11-20T09:50,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,38,5807010,2.5283,0.0,0.0
-d1b9ab36,2026-11-20T14:16,assistant,Resume from handoff,superpowers:systematic-debugging context-handoff:handoff-save,opus,112,20834040,6.7273,0.0,0.0
-c4b7b584,2026-11-20T17:35,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,51,9405793,3.3297,0.0,0.0
-c645003f,2026-11-20T23:34,assistant,Resume from handoff,/ponytail:ponytail context-handoff:handoff-save,opus,41,5620926,1.9479,0.0,0.0
-90ffb20b,2026-11-21T00:10,assistant,Resume from handoff,/ponytail:ponytail superpowers:brainstorming,opus,153,33330721,10.2884,0.0,0.3228
-37884fab,2026-11-21T01:13,assistant,Make Quentin reply faster,superpowers:brainstorming /handoff-productivity:cs-handoff,opus,29,4566649,1.8223,0.0,0.0
-a014d10a,2026-11-21T20:19,assistant,Make Quentin reply faster,context-handoff:handoff-save,opus,56,7914341,3.4493,0.0,0.0
-db40cf2f,2026-11-21T20:19,assistant,Resume from handoff,,opus,34,4682948,2.11,0.0,0.0
-4b5f49a3,2026-11-21T21:52,assistant,Resume from handoff,,opus,23,2849025,1.5027,0.0,0.0
-89e65832,2026-11-21T23:08,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,222,60345983,18.0082,0.0,0.4486
-af427546,2026-11-22T08:28,.jarvis-workspace,Recent email correspondents and projects,,opus,4,886248,1.2987,0.0,0.0
-c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary,,opus,3,644700,1.1889,0.0,0.0
-9fd5372b,2026-11-22T09:14,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,107,16958895,5.3523,0.0,0.0
-218baada,2026-11-22T12:28,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,103,18170368,5.3211,0.0,0.0
-1a47bd7a,2026-11-22T15:03,assistant,Resume from handoff,context-handoff:handoff-resume context-handoff:handoff-save,opus,46,6833690,2.5694,0.0,0.0
-40e895c5,2026-11-22T15:41,Downloads,Image teardown,/teardown watch:watch,opus,200,45589548,17.0426,0.0,0.0
-01c14315,2026-11-22T16:02,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,405,72368654,22.4063,0.0,0.4519
-1e976cef,2026-11-22T21:23,Downloads,Image teardown,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,99,22061327,7.7323,0.0,0.0
-d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,4.7015,0.0,0.0
-ce37fee4,2026-11-23T14:36,.jarvis-workspace,Last 14 days email contacts,,opus,3,660659,1.2423,0.0,0.0
-9954ce5c,2026-11-23T16:49,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,100,19602602,5.9799,0.0,0.0
-d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save,opus,118,20731178,6.2265,0.0,0.0
-8b4af204,2026-11-24T07:30,.jarvis-workspace,Email correspondents and follow-ups review,,opus,3,661019,1.236,0.0,0.0
-48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,2.896,0.0,0.0
-64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.5069,0.0,0.0
-a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.5869,0.0,0.0
-76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,2.8076,0.0,0.0
-0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,1.7355,0.0,0.0
-1a2c6ae6,2026-11-27T00:06,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,29,4048696,1.4824,0.0,0.0
-bb1b9d95,2026-11-27T01:03,assistant,Resume from handoff,/autocompact /handoff-productivity:cs-handoff,opus,164,27475347,8.4563,0.0,0.0
-25437bb0,2026-11-27T10:05,assistant,Quentin: use messaging apps and other Mac apps,superpowers:brainstorming superpowers:writing-plans,opus,72,11645398,4.9176,0.0,0.2726
-c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac apps,context-handoff:handoff-resume context-handoff:handoff-save,opus,38,5282468,1.9337,0.0,0.0
-784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,463,100897246,34.9823,0.0,2.4318
-f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936997,3.1691,0.0,0.0
-a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,6.3287,0.0,0.0
-accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,314,71351652,24.8178,0.0,0.0
-300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.4909,0.0,0.0
-b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,80,10288946,3.4211,0.0,0.0
-31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,71,9272835,2.6052,0.0,0.0
-6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,67,10035693,3.6672,0.0,0.0
-11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,154,23142887,8.406,0.0,0.0
-98faad00,2026-12-03T15:52,assistant,Quentin animation on z01 eBadge/phone,,opus,116,21968353,8.2985,0.0,0.0
-8e534878,2026-12-06T08:15,assistant,/be-more-ambitious:be-more-ambitious I love star gazing and,/be-more-ambitious:be-more-ambitious,opus,14,1870818,1.4871,0.0,0.0
-242c2342,2026-12-06T11:46,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,28,4080595,1.5854,0.0,0.0
-1cac7e13,2026-12-06T12:12,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,37,5108916,1.707,0.0,0.0
-dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,context-handoff:handoff-save /be-more-ambitious:be-more-ambitious,opus,170,31281791,8.7752,0.0,1.3698
-93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,78,15164827,5.4244,0.0,0.0
-e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,248,51693113,16.2698,0.0,0.0
-12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious /handoff-productivity:cs-handoff,opus,84,15646199,5.6563,0.0,0.4212
-d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,7.9783,0.0,2.827
-e9fc0f1e,2026-12-16T16:37,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,context-handoff:handoff-resume,opus,95,13771540,5.6266,0.0,0.0
-4fe77044,2026-12-16T16:47,assistant,E87 Ebadge Quentin integration,/be-more-ambitious:be-more-ambitious context-handoff:handoff-save,opus,152,29178199,9.5195,0.0,2.9318
-482873af,2026-12-17T08:42,assistant,Artifact board session,superpowers:systematic-debugging context-handoff:handoff-save,opus,63,9924817,3.0883,0.0,0.0
-e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,47,6595348,3.0204,0.0,0.0
-011a2d98,2026-12-17T11:42,assistant,Phone Talk button stops Quentin mid-answer,,opus,35,5492490,2.0585,0.0,0.0
-9d2daf43,2026-12-17T12:04,assistant,Stopping Quentin cancels the iMac turn,,opus,42,7382027,2.7367,0.0,0.0
-1dc0cd23,2026-12-17T12:28,assistant,Investigate slow web answers from Quentin,,opus,59,10202640,4.103,0.0,0.0
-b08b6f20,2026-12-18T08:43,assistant,Quentin Ebadge power-up loop,/be-more-ambitious:be-more-ambitious,opus,87,13974894,5.0,0.0,0.0
+c4de4696,2026-09-27T15:29,.claude,Clone claude-playbook,/plugin /reload-plugins,opus,44,10290518,4.3508,0.0,0.0
+36556f02,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,44,10034062,6.0686,0.0,0.0
+8a2f80b6,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,3.2296,0.0,0.0
+7238e98d,2026-09-28T17:11,.claude,Create architecture documentation,,opus,8,2261122,2.7263,0.0,0.0
+cfb8384f,2026-09-28T17:45,.claude,Voicebox MCP HTTP configuration,,opus,3,788965,2.0701,0.0,0.0
+adda2dbd,2026-09-29T10:42,.claude,Unified hifi control LMS plugin,,opus,6,1681667,2.5987,0.0,0.0
+dedac00c,2026-09-29T14:18,.claude,Trim .claude/agents,/reload-plugins,opus,24,7687476,4.5064,0.0,0.0
+e89e6e7b,2026-09-29T16:04,.claude,Claim credit,/claim-credit /plugin,opus,16,5048009,5.8083,0.0,0.0
+38fce639,2026-09-30T12:58,.claude,Claude MCP list,,opus,5,1369359,2.235,0.0,0.0
+17e3d964,2026-09-30T13:15,.claude,Playwright user agent check,,opus,5,1358977,2.1785,0.0,0.0
+b8083e8e,2026-09-30T13:24,.claude,pw-stealth.js get function default,,opus,3,812043,2.0454,0.0,0.0
+048d94d9,2026-09-30T13:32,.claude,Check user agent with Playwright,,opus,11,3025026,4.4841,0.0,0.0
+b2ab3073,2026-10-01T08:33,.claude,Deepcrawl installation,,opus,5,1352743,2.2007,0.0,0.0
+dd5a1116,2026-10-01T12:07,.claude,Agent-reach skills add,/plugin /agent-reach,opus,72,23316619,12.5841,0.0,0.0
+92110979,2026-10-02T18:36,.claude,Dashboard design skill installation,,opus,19,5793833,3.5478,0.0,0.0
+f99a2b49,2026-10-03T12:58,.claude,ai-os-maps-guide installation,,opus,4,1197738,2.4384,0.0,0.0
+f244b9c0,2026-10-04T09:57,.claude,Health-auto-export-server clone,,opus,10,2984009,2.815,0.0,0.0
+287509e1,2026-10-04T10:12,.claude,Health auto export MCP server,,opus,14,4264531,3.0909,0.0,0.0
+e7569562,2026-10-04T10:19,.claude,npm run build,/reload-plugins /plugin,opus,121,50437560,27.4118,0.0,0.0
+a145bf45,2026-10-07T09:50,.claude,Claude skills installation,/reload-plugins /reload-skills,opus,51,18512396,7.1903,0.0,0.0
+9f6d46b0,2026-10-07T10:52,.claude,cua.ai driver installation,/archcore:init /reload-skills,opus,23,7959677,4.5127,0.0,0.0
+46f26e40,2026-10-07T11:03,.claude,CUA driver,/reload-skills /reload-plugins,opus,21,7161650,4.0241,0.0,0.0
+5b57c8f4,2026-10-07T11:22,.claude,cua-driver call list_apps,,opus,35,12083473,13.1653,0.0,0.0
+33a01083,2026-10-08T12:13,.claude,Next steps,/plugin /doctor,opus,53,24084963,10.1397,0.0,0.0
+d2a6f815,2026-10-08T13:01,.claude,Laya-coreml GitHub repository,,opus,25,7318601,5.7647,0.0,0.0
+be1cca74,2026-10-09T09:23,.claude,Tavily agent setup skill,/plugin /reload-plugins,opus,11,6504127,6.0374,0.0,0.0
+a95a7499,2026-10-10T10:37,.claude,WCAG accessibility review agent,/agents schedule,opus,69,16850679,11.1186,0.0,0.0
+f3932e2f,2026-10-10T19:39,.claude,Jev_doctor,/reload-plugins,opus,4,1147198,2.4874,0.0,0.0
+5db8830c,2026-10-10T19:46,.claude,Jev doctor,/plugin /reload-plugins,opus,6,1782149,4.6027,0.0,0.0
+fdd96d51,2026-10-10T20:33,.claude,Fast-jev-compaction repository,,opus,15,4392677,3.0282,0.0,0.0
+82e4fdf7,2026-10-10T20:50,.claude,JevDemo build script,/plugin /reload-plugins,opus,31,9276043,4.1554,0.0,0.0
+e59d907a,2026-10-10T21:55,.claude,Archcore:init deletion,,opus,11,3216789,2.7222,0.0,0.0
+2e1e9659,2026-10-10T22:01,.claude,Jev_doctor run,/plugin,opus,11,2921060,4.3699,0.0,0.0
+2c3f4d66,2026-10-10T22:34,Desktop-jev-router,,,opus,2,543637,1.9955,0.0,0.0
+e53961c1,2026-10-11T10:29,.claude,Repo creation completed,,opus,35,11206392,5.4678,0.0,0.0
+3df9a770,2026-10-11T10:56,.claude,Unused MCP servers disabling,,opus,19,5460516,3.6921,0.0,0.0
+8aadc0d5,2026-10-11T11:25,.claude,Diff plugin directory,/plugin plugin-authoring,opus,94,17827012,13.8551,0.0,0.0
+d69fe483,2026-10-12T08:24,.claude,TinyFish Claude Code connection,/plugin /reload-plugins,haiku,45,7600313,2.924,0.0,0.0
+e4813bb6,2026-10-13T13:40,.claude,Recommendation question,,fable,10,1664079,4.7091,4.1399,0.0
+12cda0ba,2026-10-13T16:49,.claude,Relay plugin dir,/plugin plugin-authoring,fable,42,8600463,13.0376,10.4544,0.0
+ed782a82,2026-10-14T22:41,.claude,Settings.json validation check,/rate-limit-options /plugin,haiku,55,9544816,4.3416,0.0,0.0
+9628a021,2026-10-16T18:06,.claude,Open-meteo installation,/ponytail:ponytail-audit /plugin,opus,37,5110263,4.4554,0.0,0.0
+5168e22e,2026-10-16T23:10,.claude,Trigger update for task-prompt-ready,/reload-plugins,opus,9,899209,1.9877,0.0,0.0
+59a9b34e,2026-10-18T02:01,.claude,Autocompact buffer,/plugin /huggingface-skills:huggingface-local-mo,opus,8,1088042,2.6298,0.0,0.0
+a759323d,2026-10-18T15:23,.claude,Markitdown-ocr installation,/plugin /reload-plugins,fable,18,2258409,4.2014,3.7618,0.0
+facaef41,2026-10-21T12:04,.claude,Review plugins,/claude-mem:babysit /claudinator,fable,31,4060820,6.5786,3.4143,0.0
+acfa3839,2026-10-21T12:28,.claude,GitHub check,/ponytail:ponytail,sonnet,39,3950018,2.198,0.0,0.0
+d251d782,2026-10-21T23:14,.claude,Enabling cc-plugin-you-should-know builtin plugin,/plugin /reload-plugins,fable,17,1982837,3.4469,3.3427,0.0
+ae4f385c,2026-10-22T08:33,.claude,Graphify /graphify,/graphify,fable,113,22115072,36.5281,31.6768,5.9813
+bc7cdb83,2026-10-27T22:45,.claude,Claude Code telemetry collector,/graphify,fable,40,5204999,7.5192,4.4033,1.4729
+c7e9f219,2026-10-28T15:23,Obsidian-second-brain,Wiki-ingest for second-brain-articles.md,/agents claude-obsidian:wiki-ingest,opus,42,9369109,9.0661,0.0,0.0
+f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP critiques,/effort,fable,8,372173,2.4753,2.4753,0.424
+1f6e8b89,2026-10-28T16:03,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,7,353293,2.4184,2.4184,0.3593
+3a86c9db,2026-10-29T14:48,home,Claude telemetry,session-metrics:session-metrics /plugin,sonnet,40,4436259,2.6183,0.0,0.0
+43ca4bbe,2026-10-30T00:36,.claude,Voicebox MCP server setup,/mcp,fable,15,1261484,2.6729,2.3523,0.0
+dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,103,19034206,15.9513,0.0,0.0
+7a23d916,2026-10-30T15:38,dashboards-source,Dashboard status.json sync loop,/loop,opus,46,3914395,2.1315,0.0,0.0
+3e60ed38,2026-10-30T22:34,dashboards-source,Baskers.net WCAG 2.2 AA audit,/effort /autocompact,opus,62,6193622,2.8829,0.0,0.0
+af20eb96,2026-11-06T08:38,.claude,Prompts.chat self-hosting setup,/login,fable,8,555518,1.9656,1.8067,0.0
+d5408350,2026-11-06T09:22,dashboards-source,Repo efficiency review,ponytail:ponytail-audit,fable,139,14345070,16.8152,16.8152,10.6263
+4b90851a,2026-11-06T09:42,dashboards-efficiency,Run_ratings.sh and amm_watch.py rollback,/goal,opus,22,2404855,3.6164,0.0,0.0
+3539ab6c,2026-11-06T10:31,dashboards-efficiency,,/goal,opus,42,4650175,5.4884,0.0,0.0
+2ba129ca,2026-11-06T11:02,dashboards-efficiency,Tayside shell DATA blob investigation,,fable,14,1306917,1.9318,1.9318,0.0
+861e0737,2026-11-06T11:42,dashboards,Npt-social fetch cache reuse audit,,opus,17,1817928,2.9682,0.0,0.0
+bdfc5336,2026-11-06T12:20,dashboards-npt22,Fetch_npt_social API cache scheduling,,opus,48,6455534,7.1161,0.0,0.0
+c06b0aee,2026-11-07T10:32,.claude,Graphify codebase queries,/graphify,opus,86,11319605,4.5659,0.0,1.7899
+661a9b1a,2026-11-07T11:49,.claude,Motion-prompt library,motion-prompt,opus,112,24032907,25.0682,0.0,14.8243
+cafbb538,2026-11-07T12:42,.claude,ai-second-brain skill clone,/plugin /reload-plugins,opus,31,2922174,2.7241,0.0,0.0
+a52c6489,2026-11-08T02:13,.claude,Remove playwright MCP server scope,/plugin /reload-plugins,opus,14,1458152,2.8989,0.0,0.0
+9211f009,2026-11-08T11:19,dashboards,Token doctor spend diagnosis,/token-doctor,opus,283,28308153,41.4327,0.0,33.8389
+f94bbbf6,2026-11-08T22:50,.claude,X-Wing teardown simulator,/reload-skills /reload-plugins,opus,16,1832780,5.0929,0.0,0.0
+dd0c887e,2026-11-09T09:06,home,Linux VM for running repo tests,cua-sandboxes,opus,31,3059155,3.8403,0.0,0.0
+5c37a1e4,2026-11-09T17:02,home,Linux test VM on Mac,,opus,9,821316,1.9329,0.0,0.0
+46b65e00,2026-11-10T08:23,Obsidian-second-brain,Graphify query: Done workflow to memory folder,,opus,59,7272368,7.942,0.0,0.0
+a69bdae6,2026-11-10T16:31,Obsidian-second-brain,Routine-notes skipped deletion,superpowers:systematic-debugging,opus,31,3654172,4.9931,0.0,0.0
+a6931dcd,2026-11-10T17:03,Obsidian-second-brain,Done workflow to memory folder,graphify context-handoff:handoff-save,opus,258,38233139,52.2348,0.0,35.0944
+f8e8fa68,2026-11-10T23:45,Obsidian-second-brain,Graphify codebase graph,/graphify handoff-productivity:session-handoff,opus,172,23696660,28.1515,0.0,10.3662
+3ec896ef,2026-11-11T08:50,dashboards,Graphify codebase graph,/graphify,opus,44,5543141,9.6075,0.0,5.0371
+aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase graph,/graphify handoff-productivity:cs-handoff-author,opus,165,26160741,29.0265,0.0,9.8907
+2138baec,2026-11-11T13:10,Obsidian-second-brain,Weekly vault check,,opus,47,5291748,5.0585,0.0,0.0
+475e331a,2026-11-11T13:21,Obsidian-second-brain,Graphify update and nightly-ingest check,graphify,opus,45,5882193,9.8416,0.0,3.5348
+fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,10,979992,2.278,0.0,0.0
+eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.5661,0.0,0.0
+0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.7163,0.0,0.0
+d72a13cb,2026-11-20T00:30,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,113,21929824,8.3224,0.0,0.8526
+fc0865dc,2026-11-20T08:18,assistant,Resume from handoff,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,100,18191736,6.7614,0.0,0.0
+87285dd2,2026-11-20T08:42,assistant,Add web search to Quentin,claude-api /handoff-productivity:cs-handoff,opus,88,21856363,9.1117,0.0,0.0
+8cd31110,2026-11-20T09:50,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,39,5973626,3.9266,0.0,0.0
+d1b9ab36,2026-11-20T14:16,assistant,Resume from handoff,superpowers:systematic-debugging context-handoff:handoff-save,opus,113,21036554,8.475,0.0,0.0
+c4b7b584,2026-11-20T17:35,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,51,9405793,3.8973,0.0,0.0
+c645003f,2026-11-20T23:34,assistant,Resume from handoff,/ponytail:ponytail context-handoff:handoff-save,opus,41,5620926,2.2754,0.0,0.0
+90ffb20b,2026-11-21T00:10,assistant,Resume from handoff,/ponytail:ponytail superpowers:brainstorming,opus,154,33472690,11.6477,0.0,0.3228
+37884fab,2026-11-21T01:13,assistant,Make Quentin reply faster,superpowers:brainstorming /handoff-productivity:cs-handoff,opus,30,4721717,2.8913,0.0,0.0
+a014d10a,2026-11-21T20:19,assistant,Make Quentin reply faster,context-handoff:handoff-save,opus,56,7914341,4.3819,0.0,0.0
+db40cf2f,2026-11-21T20:19,assistant,Resume from handoff,,opus,34,4682948,2.7025,0.0,0.0
+4b5f49a3,2026-11-21T21:52,assistant,Resume from handoff,,opus,23,2849025,2.0076,0.0,0.0
+89e65832,2026-11-21T23:08,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,225,60920324,22.3868,0.0,0.7525
+af427546,2026-11-22T08:28,.jarvis-workspace,Recent email correspondents and projects,,opus,4,886248,1.9783,0.0,0.0
+c18f0aa0,2026-11-22T08:58,.jarvis-workspace,Overnight email and calendar summary,,opus,3,644700,1.8396,0.0,0.0
+9fd5372b,2026-11-22T09:14,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,108,17113835,6.8069,0.0,0.0
+218baada,2026-11-22T12:28,assistant,Resume from handoff,/context-handoff:handoff-resume context-handoff:handoff-save,opus,104,18325351,6.5344,0.0,0.0
+1a47bd7a,2026-11-22T15:03,assistant,Resume from handoff,context-handoff:handoff-resume context-handoff:handoff-save,opus,46,6833690,2.958,0.0,0.0
+40e895c5,2026-11-22T15:41,Downloads,Image teardown,/teardown watch:watch,opus,201,45812468,20.0995,0.0,0.0
+01c14315,2026-11-22T16:02,assistant,Resume from handoff,superpowers:brainstorming superpowers:writing-plans,opus,408,72783660,26.7452,0.0,0.7215
+1e976cef,2026-11-22T21:23,Downloads,Image teardown,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,100,22209694,9.2155,0.0,0.0
+d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,5.634,0.0,0.0
+ce37fee4,2026-11-23T14:36,.jarvis-workspace,Last 14 days email contacts,,opus,3,660659,1.9177,0.0,0.0
+9954ce5c,2026-11-23T16:49,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,101,19802825,7.5575,0.0,0.0
+d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save,opus,119,20925796,7.8542,0.0,0.0
+8b4af204,2026-11-24T07:30,.jarvis-workspace,Email correspondents and follow-ups review,,opus,3,661019,1.9108,0.0,0.0
+48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,3.4465,0.0,0.0
+64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.8188,0.0,0.0
+a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.9675,0.0,0.0
+76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,3.2048,0.0,0.0
+0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,2.047,0.0,0.0
+1a2c6ae6,2026-11-27T00:06,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,30,4188700,2.387,0.0,0.0
+bb1b9d95,2026-11-27T01:03,assistant,Resume from handoff,/autocompact /handoff-productivity:cs-handoff,opus,164,27475347,9.4931,0.0,0.0
+25437bb0,2026-11-27T10:05,assistant,Quentin: use messaging apps and other Mac apps,superpowers:brainstorming superpowers:writing-plans,opus,73,11842220,6.5804,0.0,0.2726
+c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac apps,context-handoff:handoff-resume context-handoff:handoff-save,opus,38,5282468,2.2934,0.0,0.0
+784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,467,101669167,42.764,0.0,3.6538
+f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936997,4.5846,0.0,0.0
+6632dc03,2026-11-28T23:30,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,18,2052673,2.0157,0.0,0.0
+a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,7.3923,0.0,0.0
+3d2a3b0e,2026-11-30T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,14,1626686,1.8738,0.0,0.0
+accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,317,72026861,31.9702,0.0,0.0
+300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.8656,0.0,0.0
+b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,56,7050401,3.1171,0.0,0.0
+31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,54,6944764,3.1332,0.0,0.0
+6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,67,10035693,4.34,0.0,0.0
+11210f97,2026-12-02T12:41,assistant,Explore BagiBagi Z01 badge for Quentin,/handoff:pickup context-handoff:handoff-resume,opus,154,23142887,10.0286,0.0,0.0
+98faad00,2026-12-03T15:52,assistant,Quentin animation on z01 eBadge/phone,,opus,118,22407837,11.9622,0.0,0.0
+8e534878,2026-12-06T08:15,assistant,/be-more-ambitious:be-more-ambitious I love star gazing and,/be-more-ambitious:be-more-ambitious,opus,14,1870818,2.0458,0.0,0.0
+242c2342,2026-12-06T11:46,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,29,4229252,2.6079,0.0,0.0
+1cac7e13,2026-12-06T12:12,assistant,Explore BagiBagi Z01 badge for Quentin,,opus,37,5108916,1.9813,0.0,0.0
+dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,context-handoff:handoff-save /be-more-ambitious:be-more-ambitious,opus,171,31425870,10.1608,0.0,2.0672
+93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,80,15540076,7.9897,0.0,0.0
+eef9eb89,2026-12-10T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,15,1879208,2.0152,0.0,0.0
+e430b211,2026-12-13T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,21,2608966,2.0697,0.0,0.0
+95775a00,2026-12-14T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,16,1973161,1.8453,0.0,0.0
+e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,249,51914837,19.6994,0.0,0.0
+12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious /handoff-productivity:cs-handoff,opus,86,16025220,8.212,0.0,0.4212
+d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,8.7389,0.0,2.827
+e9fc0f1e,2026-12-16T16:37,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,context-handoff:handoff-resume,opus,96,13936387,7.7049,0.0,0.0
+4fe77044,2026-12-16T16:47,assistant,E87 Ebadge Quentin integration,/be-more-ambitious:be-more-ambitious context-handoff:handoff-save,opus,153,29378601,11.3169,0.0,2.9318
+482873af,2026-12-17T08:42,assistant,Artifact board session,superpowers:systematic-debugging context-handoff:handoff-save,opus,63,9924817,3.488,0.0,0.0
+e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,47,6595348,3.8996,0.0,0.0
+011a2d98,2026-12-17T11:42,assistant,Phone Talk button stops Quentin mid-answer,,opus,36,5642469,3.1327,0.0,0.0
+9d2daf43,2026-12-17T12:04,assistant,Stopping Quentin cancels the iMac turn,,opus,43,7545705,4.0194,0.0,0.0
+1dc0cd23,2026-12-17T12:28,assistant,Investigate slow web answers from Quentin,,opus,61,10543397,6.4865,0.0,0.0
+b08b6f20,2026-12-18T08:43,assistant,Quentin Ebadge power-up loop,/be-more-ambitious:be-more-ambitious,opus,87,13974894,5.9308,0.0,0.0

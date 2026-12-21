@@ -1,0 +1,26 @@
+key,start,end,input,cw5m,cw1h,cache_read,output,checked,source
+fable-5-2,,,8,10,16,0.20,40,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+mythos-5-2,,,8,10,16,0.20,40,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+fable-5-1,,,10,12.5,20,0.25,50,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+mythos-5-1,,,10,12.5,20,0.25,50,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+fable-5,,,10,12.5,20,1,50,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+mythos-5,,,10,12.5,20,1,50,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-5-6,,,4,5,8,0.20,20,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-5-5,,,4,5,8,0.20,20,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-5,,,5,6.25,10,0.50,25,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-4-8,,,5,6.25,10,0.50,25,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-4-7,,,5,6.25,10,0.50,25,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-4-6,,,5,6.25,10,0.50,25,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-4-5,,,5,6.25,10,0.50,25,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-4-1,,,15,18.75,30,1.5,75,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+opus-4,,,15,18.75,30,1.5,75,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+sonnet-5-6,,,2,2.5,4,0.10,10,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+sonnet-5-5,,,2,2.5,4,0.10,10,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+sonnet-5,,,2,2.5,4,0.20,10,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+sonnet-4-6,,,3,3.75,6,0.30,15,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+sonnet-4-5,,,3,3.75,6,0.30,15,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+sonnet-4,,,3,3.75,6,0.30,15,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+haiku-5-5,,,0.10,0.125,0.20,0.01,0.50,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+haiku-5-5-long,,,0.50,0.625,1,0.05,2.50,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+haiku-4-5,,,1,1.25,2,0.10,5,2026-12-21,https://platform.claude.com/docs/en/about-claude/pricing
+haiku-3-5,,,0.8,1,1.6,0.08,4,2026-10-28,carried over from the old table
