@@ -110,7 +110,6 @@ ce37fee4,2026-11-23T14:36,.jarvis-workspace,Last 14 days email contacts,,opus,3,
 d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save,opus,119,20925796,7.8542,0.0,0.0
 8b4af204,2026-11-24T07:30,.jarvis-workspace,Email correspondents and follow-ups review,,opus,3,661019,1.9108,0.0,0.0
 48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,3.4465,0.0,0.0
-64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.8188,0.0,0.0
 a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.9675,0.0,0.0
 76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,3.2048,0.0,0.0
 0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,2.047,0.0,0.0
@@ -149,3 +148,4 @@ e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,47,6595348,3.89
 9d2daf43,2026-12-17T12:04,assistant,Stopping Quentin cancels the iMac turn,,opus,43,7545705,4.0194,0.0,0.0
 1dc0cd23,2026-12-17T12:28,assistant,Investigate slow web answers from Quentin,,opus,61,10543397,6.4865,0.0,0.0
 b08b6f20,2026-12-18T08:43,assistant,Quentin Ebadge power-up loop,/be-more-ambitious:be-more-ambitious,opus,87,13974894,5.9308,0.0,0.0
+09226c02,2026-12-22T00:37,assistant,/claude-obsidian:wiki-ingest,/claude-obsidian:wiki-ingest scheduled-task-prompt-edit:scheduled-tas,opus,64,11477720,5.7068,0.0,0.0355
