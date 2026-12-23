@@ -54,7 +54,7 @@ f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP crit
 1f6e8b89,2026-10-28T16:03,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,7,353293,2.4184,2.4184,0.3593
 3a86c9db,2026-10-29T14:48,home,Claude telemetry,session-metrics:session-metrics /plugin,sonnet,40,4436259,2.6183,0.0,0.0
 43ca4bbe,2026-10-30T00:36,.claude,Voicebox MCP server setup,/mcp,fable,15,1261484,2.6729,2.3523,0.0
-dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,119,23229593,22.6168,0.0,0.0
+dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,129,24288319,23.7193,0.0,0.0
 7a23d916,2026-10-30T15:38,dashboards-source,Dashboard status.json sync loop,/loop,opus,46,3914395,2.1315,0.0,0.0
 3e60ed38,2026-10-30T22:34,dashboards-source,Baskers.net WCAG 2.2 AA audit,/effort /autocompact,opus,62,6193622,2.8829,0.0,0.0
 af20eb96,2026-11-06T08:38,.claude,Prompts.chat self-hosting setup,/login,fable,8,555518,1.9656,1.8067,0.0
