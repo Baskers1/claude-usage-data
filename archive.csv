@@ -318,4 +318,4 @@ day,project,model,confidence,input,cw5m,cw1h,cache_read,output,requests,cost_usd
 2026-12-24,Obsidian-second-brain,claude-sonnet-5-6,Measured,56,158172,0,1837852,18639,22,0.7657,0
 2026-12-24,assistant,claude-haiku-5-5,Measured,10,118711,0,180491,3696,5,0.0245,0
 2026-12-24,assistant,claude-opus-5-6,Measured,104,0,330408,12432418,33463,48,5.7994,0
-2026-12-25,assistant,claude-opus-5-6,Measured,181374,1555,37493,1564425,20375,9,1.7536,0
+2026-12-25,assistant,claude-opus-5-6,Measured,181388,1555,200060,2794436,23869,16,3.3701,0
