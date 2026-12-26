@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-c4de4696,2026-09-27T15:29,.claude,Clone claude-playbook,/plugin /reload-plugins,opus,44,10290518,4.3508,0.0,0.0
 36556f02,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,44,10034062,6.0686,0.0,0.0
 8a2f80b6,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,3.2296,0.0,0.0
 7238e98d,2026-09-28T17:11,.claude,Create architecture documentation,,opus,8,2261122,2.7263,0.0,0.0
@@ -119,6 +118,7 @@ f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,7.3923,0.0,0.0
 3d2a3b0e,2026-11-30T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,14,1626686,1.8738,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,317,72026861,31.9702,0.0,0.0
+300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.8656,0.0,0.0
 b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,56,7050401,3.1171,0.0,0.0
 31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,54,6944764,3.1332,0.0,0.0
 6282b1ec,2026-12-02T12:14,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,67,10035693,4.34,0.0,0.0
