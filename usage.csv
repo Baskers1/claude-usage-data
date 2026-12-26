@@ -532,3 +532,8 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-25T10,assistant,opus,14,3494,162567,1230011,7,1.6165
 2026-12-26T10,assistant--claude,haiku,12,1409,56970,261547,6,0.0104
 2026-12-26T10,assistant--claude,sonnet,12,1548,96237,232001,6,0.2793
+2026-12-26T11,assistant--claude,haiku,2,275,63544,0,1,0.0081
+2026-12-26T11,assistant--claude,sonnet,8,1015,63407,184301,4,0.1871
+2026-12-26T12,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,opus,287918,57130,456499,6133167,27,7.168
+2026-12-26T12,assistant--claude,haiku,2,245,315,63544,1,0.0008
+2026-12-26T12,assistant--claude,sonnet,4,393,1684,128211,2,0.021

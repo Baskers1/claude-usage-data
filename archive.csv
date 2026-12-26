@@ -319,5 +319,6 @@ day,project,model,confidence,input,cw5m,cw1h,cache_read,output,requests,cost_usd
 2026-12-24,assistant,claude-haiku-5-5,Measured,10,118711,0,180491,3696,5,0.0245,0
 2026-12-24,assistant,claude-opus-5-6,Measured,104,0,330408,12432418,33463,48,5.7994,0
 2026-12-25,assistant,claude-opus-5-6,Measured,181388,1555,200060,2794436,23869,16,3.3701,0
-2026-12-26,assistant--claude,claude-haiku-5-5,Measured,12,56970,0,261547,1409,6,0.0104,0
-2026-12-26,assistant--claude,claude-sonnet-5-5,Measured,12,96237,0,232001,1548,6,0.2793,0
+2026-12-26,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,claude-opus-5-6,Measured,287918,1626,454873,6133167,57130,27,7.168,0
+2026-12-26,assistant--claude,claude-haiku-5-5,Measured,16,120829,0,325091,1929,8,0.0193,0
+2026-12-26,assistant--claude,claude-sonnet-5-5,Measured,24,161328,0,544513,2956,12,0.4874,0
