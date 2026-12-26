@@ -116,7 +116,6 @@ c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac ap
 f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936997,4.5846,0.0,0.0
 6632dc03,2026-11-28T23:30,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,18,2052673,2.0157,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,7.3923,0.0,0.0
-3d2a3b0e,2026-11-30T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,14,1626686,1.8738,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,317,72026861,31.9702,0.0,0.0
 b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,56,7050401,3.1171,0.0,0.0
 31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,54,6944764,3.1332,0.0,0.0
@@ -148,4 +147,5 @@ b08b6f20,2026-12-18T08:43,assistant,Quentin Ebadge power-up loop,/be-more-ambiti
 dab325cc,2026-12-23T22:59,assistant,Latest handoff continuation,superpowers:systematic-debugging superpowers:test-driven-development,opus,117,27256616,13.9261,0.0,1.5789
 99c99793,2026-12-24T23:51,assistant,ZN06 badge face wiping in pocket,,opus,24,4105619,4.5454,0.0,0.0028
 b7a94f4f,2026-12-26T12:08,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,/be-more-ambitious acting as orchestrator using cheaper,/be-more-ambitious:be-more-ambitious motion-style-recipe:motion-style-recipe,opus,107,28912275,21.8048,0.0,0.0
-c2ffa982,2026-12-26T13:23,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Holiday photo and video journal fixes,,opus,32,6016637,4.0306,0.0,0.0
+c2ffa982,2026-12-26T13:23,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Holiday photo and video journal fixes,/footage-to-timeline,opus,38,7918161,4.9959,0.0,0.0
+a2947593,2026-12-26T17:24,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,/watch-video:watch-video https://www.youtube.com/watch?v=_v.,/watch-video:watch-video,opus,54,14714106,8.5822,0.0,0.0
