@@ -319,3 +319,5 @@ day,project,model,confidence,input,cw5m,cw1h,cache_read,output,requests,cost_usd
 2026-12-24,assistant,claude-haiku-5-5,Measured,10,118711,0,180491,3696,5,0.0245,0
 2026-12-24,assistant,claude-opus-5-6,Measured,104,0,330408,12432418,33463,48,5.7994,0
 2026-12-25,assistant,claude-opus-5-6,Measured,181388,1555,200060,2794436,23869,16,3.3701,0
+2026-12-26,assistant--claude,claude-haiku-5-5,Measured,12,56970,0,261547,1409,6,0.0104,0
+2026-12-26,assistant--claude,claude-sonnet-5-5,Measured,12,96237,0,232001,1548,6,0.2793,0
