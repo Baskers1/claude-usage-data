@@ -1,5 +1,5 @@
 hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens,requests,cost_usd
-2026-09-28T17,.claude,opus,22,3224,528514,2518327,11,4.7963
+2026-09-28T17,.claude,opus,6,1022,242567,545370,3,2.0701
 2026-09-29T10,.claude,opus,12,2036,284875,1394744,6,2.5987
 2026-09-29T14,.claude,opus,58,8740,358414,7320264,24,4.5064
 2026-09-29T16,.claude,opus,8,1012,273815,816756,4,2.3741

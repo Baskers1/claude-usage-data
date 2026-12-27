@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-7238e98d,2026-09-28T17:11,.claude,Create architecture documentation,,opus,8,2261122,2.7263,0.0,0.0
 cfb8384f,2026-09-28T17:45,.claude,Voicebox MCP HTTP configuration,,opus,3,788965,2.0701,0.0,0.0
 adda2dbd,2026-09-29T10:42,.claude,Unified hifi control LMS plugin,,opus,6,1681667,2.5987,0.0,0.0
 dedac00c,2026-09-29T14:18,.claude,Trim .claude/agents,/reload-plugins,opus,24,7687476,4.5064,0.0,0.0
@@ -129,6 +128,7 @@ dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,contex
 93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,80,15540076,7.9897,0.0,0.0
 eef9eb89,2026-12-10T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,15,1879208,2.0152,0.0,0.0
 e430b211,2026-12-13T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,21,2608966,2.0697,0.0,0.0
+95775a00,2026-12-14T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,16,1973161,1.8453,0.0,0.0
 e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,249,51914837,19.6994,0.0,0.0
 12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious /handoff-productivity:cs-handoff,opus,86,16025220,8.212,0.0,0.4212
 d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,8.7389,0.0,2.827
