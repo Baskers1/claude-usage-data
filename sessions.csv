@@ -1,6 +1,6 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-36556f02,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,44,10034062,6.0686,0.0,0.0
-8a2f80b6,2026-09-28T10:19,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,3.2296,0.0,0.0
+36556f02,2026-09-28T10:32,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,24,5790460,3.3962,0.0,0.0
+8a2f80b6,2026-09-28T10:32,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,3.2296,0.0,0.0
 7238e98d,2026-09-28T17:11,.claude,Create architecture documentation,,opus,8,2261122,2.7263,0.0,0.0
 cfb8384f,2026-09-28T17:45,.claude,Voicebox MCP HTTP configuration,,opus,3,788965,2.0701,0.0,0.0
 adda2dbd,2026-09-29T10:42,.claude,Unified hifi control LMS plugin,,opus,6,1681667,2.5987,0.0,0.0
