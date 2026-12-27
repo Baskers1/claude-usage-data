@@ -1,6 +1,5 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-36556f02,2026-09-28T12:14,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,22,5351524,3.2717,0.0,0.0
-8a2f80b6,2026-09-28T12:14,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,3.2296,0.0,0.0
+8a2f80b6,2026-09-28T14:46,.claude,File organization search,/mcp__prompts-chat__image /plugin,opus,11,3439088,3.2296,0.0,0.0
 7238e98d,2026-09-28T17:11,.claude,Create architecture documentation,,opus,8,2261122,2.7263,0.0,0.0
 cfb8384f,2026-09-28T17:45,.claude,Voicebox MCP HTTP configuration,,opus,3,788965,2.0701,0.0,0.0
 adda2dbd,2026-09-29T10:42,.claude,Unified hifi control LMS plugin,,opus,6,1681667,2.5987,0.0,0.0
@@ -116,6 +115,7 @@ c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac ap
 f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936997,4.5846,0.0,0.0
 6632dc03,2026-11-28T23:30,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,18,2052673,2.0157,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,7.3923,0.0,0.0
+3d2a3b0e,2026-11-30T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,14,1626686,1.8738,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,317,72026861,31.9702,0.0,0.0
 b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adhd,opus,56,7050401,3.1171,0.0,0.0
 31382f80,2026-12-02T10:33,.claude,Impeccable init,/impeccable context-handoff:handoff-save,opus,54,6944764,3.1332,0.0,0.0
