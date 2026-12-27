@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-cfb8384f,2026-09-28T17:45,.claude,Voicebox MCP HTTP configuration,,opus,3,788965,2.0701,0.0,0.0
 adda2dbd,2026-09-29T10:42,.claude,Unified hifi control LMS plugin,,opus,6,1681667,2.5987,0.0,0.0
 dedac00c,2026-09-29T14:18,.claude,Trim .claude/agents,/reload-plugins,opus,24,7687476,4.5064,0.0,0.0
 e89e6e7b,2026-09-29T16:04,.claude,Claim credit,/claim-credit /plugin,opus,16,5048009,5.8083,0.0,0.0
@@ -102,6 +101,7 @@ d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,5.634,0.0,0
 9954ce5c,2026-11-23T16:49,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,101,19802825,7.5575,0.0,0.0
 d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save,opus,119,20925796,7.8542,0.0,0.0
 48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,3.4465,0.0,0.0
+64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.8188,0.0,0.0
 a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.9675,0.0,0.0
 76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,3.2048,0.0,0.0
 0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,2.047,0.0,0.0
