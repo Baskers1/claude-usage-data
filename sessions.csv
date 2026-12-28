@@ -99,7 +99,6 @@ d6c075d1,2026-11-23T12:59,Downloads,Image teardown,,opus,69,11952642,5.634,0.0,0
 9954ce5c,2026-11-23T16:49,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,101,19802825,7.5575,0.0,0.0
 d8a1c475,2026-11-23T17:34,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save,opus,119,20925796,7.8542,0.0,0.0
 48a27d94,2026-11-26T11:22,assistant,Resume from handoff,,opus,66,8462349,3.4465,0.0,0.0
-64b21aeb,2026-11-26T16:26,assistant,Resume from handoff,context-handoff:handoff-save,opus,30,4029108,1.8188,0.0,0.0
 a7d1dca5,2026-11-26T16:36,assistant,Resume from handoff,/handoff-productivity:cs-handoff,opus,83,11810044,3.9675,0.0,0.0
 76822b6b,2026-11-26T16:57,assistant,Quentin: captions under his face,/handoff-productivity:cs-handoff context-handoff:handoff-save,opus,57,8471707,3.2048,0.0,0.0
 0266ef2e,2026-11-26T23:43,assistant,Resume from handoff,,opus,35,4820055,2.047,0.0,0.0
@@ -148,4 +147,5 @@ b7a94f4f,2026-12-26T12:08,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-
 c2ffa982,2026-12-26T13:23,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Holiday photo and video journal fixes,/footage-to-timeline anthropic-skills:xlsx,opus,206,51407879,35.9074,0.0,0.0
 a2947593,2026-12-26T17:24,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,/watch-video:watch-video https://www.youtube.com/watch?v=_v.,/watch-video:watch-video,opus,54,14714106,8.5822,0.0,0.0
 0b55c428,2026-12-28T13:14,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Semi Day 1 lockdown series,,fable,69,17151587,22.741,21.2513,0.0
-9054618c,2026-12-28T13:21,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Semi Day 1 lockdown series,,fable,68,19409513,18.6272,18.6272,0.0
+9054618c,2026-12-28T13:21,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Semi Day 1 lockdown series,mallorca-day-film,fable,63,17763420,18.9501,18.9501,0.0
+bb89ea3a,2026-12-28T15:13,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,Semi Day 1 lockdown series,mallorca-day-film,fable,47,7889314,8.0951,8.0951,2.6668
