@@ -324,5 +324,5 @@ day,project,model,confidence,input,cw5m,cw1h,cache_read,output,requests,cost_usd
 2026-12-26,assistant--claude,claude-haiku-5-5,Measured,16,120829,0,325091,1929,8,0.0193,0
 2026-12-26,assistant--claude,claude-sonnet-5-5,Measured,24,161328,0,544513,2956,12,0.4874,0
 2026-12-27,Obsidian-second-brain,claude-sonnet-5-6,Measured,6,39973,0,63497,1185,2,0.1181,0
-2026-12-28,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,claude-fable-5-1,Measured,4880,101977,1259360,41885220,241960,173,49.08,0
-2026-12-28,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,claude-opus-5-6,Measured,221243,2155,1778872,38052700,308656,159,28.9104,0
+2026-12-28,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,claude-fable-5-1,Measured,9152,565524,1275954,86692136,410347,334,74.87,0
+2026-12-28,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,claude-opus-5-6,Measured,221261,2155,1907035,39344473,314079,168,30.3026,0
