@@ -531,4 +531,5 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-26T23,Obsidian-second-brain,sonnet,6,814,39904,63571,2,0.1143
 2026-12-27T13,Obsidian-second-brain,sonnet,6,1185,39973,63497,2,0.1181
 2026-12-28T09,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,opus,66,71604,315580,6357257,30,5.2284
-2026-12-28T10,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,opus,48,37123,257234,5364559,23,3.8734
+2026-12-28T10,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,opus,220963,71978,468248,6967288,30,7.4564
+2026-12-28T11,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,opus,50,45880,284778,6013224,23,4.3987
