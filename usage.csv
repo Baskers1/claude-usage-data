@@ -1,5 +1,4 @@
 hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens,requests,cost_usd
-2026-09-30T00,.claude,opus,24,1794,334263,3620337,12,3.4341
 2026-09-30T12,.claude,opus,8,1478,244704,846395,4,2.1565
 2026-09-30T13,.claude,opus,26,4877,721032,2801879,13,6.4263
 2026-10-01T00,.claude,opus,10,1357,247297,1137406,5,2.233
@@ -538,3 +537,4 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-28T18,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,fable,4266,148857,626213,48590921,170,27.6245
 2026-12-28T18,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,opus,18,5423,128163,1291773,9,1.3922
 2026-12-28T19,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,fable,1620,27635,152354,14109163,59,7.0171
+2026-12-28T23,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,fable,34,474,95131,173548,2,1.97
