@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-048d94d9,2026-10-01T00:12,.claude,Check user agent with Playwright,,opus,7,1945006,2.3601,0.0,0.0
 b2ab3073,2026-10-01T08:33,.claude,Deepcrawl installation,,opus,5,1352743,2.2007,0.0,0.0
 dd5a1116,2026-10-01T12:07,.claude,Agent-reach skills add,/plugin /agent-reach,opus,72,23316619,12.5841,0.0,0.0
 92110979,2026-10-02T18:36,.claude,Dashboard design skill installation,,opus,19,5793833,3.5478,0.0,0.0
@@ -78,6 +77,7 @@ eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-
 d72a13cb,2026-11-20T00:30,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,113,21929824,8.3224,0.0,0.8526
 fc0865dc,2026-11-20T08:18,assistant,Resume from handoff,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,100,18191736,6.7614,0.0,0.0
 87285dd2,2026-11-20T08:42,assistant,Add web search to Quentin,claude-api /handoff-productivity:cs-handoff,opus,88,21856363,9.1117,0.0,0.0
+e9dc80cb,2026-11-20T09:41,assistant,Resume from handoff,/ponytail:ponytail,opus,19,2461220,1.706,0.0,0.0
 8cd31110,2026-11-20T09:50,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,39,5973626,3.9266,0.0,0.0
 d1b9ab36,2026-11-20T14:16,assistant,Resume from handoff,superpowers:systematic-debugging context-handoff:handoff-save,opus,113,21036554,8.475,0.0,0.0
 c4b7b584,2026-11-20T17:35,assistant,Resume from handoff,context-handoff:handoff-resume /ponytail:ponytail,opus,51,9405793,3.8973,0.0,0.0
