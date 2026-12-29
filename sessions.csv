@@ -1,8 +1,5 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-38fce639,2026-09-30T12:58,.claude,Claude MCP list,,opus,5,1369359,2.235,0.0,0.0
-17e3d964,2026-09-30T13:15,.claude,Playwright user agent check,,opus,5,1358977,2.1785,0.0,0.0
-b8083e8e,2026-09-30T13:24,.claude,pw-stealth.js get function default,,opus,3,812043,2.0454,0.0,0.0
-048d94d9,2026-09-30T13:32,.claude,Check user agent with Playwright,,opus,11,3025026,4.4841,0.0,0.0
+048d94d9,2026-10-01T00:12,.claude,Check user agent with Playwright,,opus,7,1945006,2.3601,0.0,0.0
 b2ab3073,2026-10-01T08:33,.claude,Deepcrawl installation,,opus,5,1352743,2.2007,0.0,0.0
 dd5a1116,2026-10-01T12:07,.claude,Agent-reach skills add,/plugin /agent-reach,opus,72,23316619,12.5841,0.0,0.0
 92110979,2026-10-02T18:36,.claude,Dashboard design skill installation,,opus,19,5793833,3.5478,0.0,0.0
@@ -44,6 +41,7 @@ bc7cdb83,2026-10-27T22:45,.claude,Claude Code telemetry collector,/graphify,fabl
 c7e9f219,2026-10-28T15:23,Obsidian-second-brain,Wiki-ingest for second-brain-articles.md,/agents claude-obsidian:wiki-ingest,opus,42,9369109,9.0661,0.0,0.0
 f0a5628f,2026-10-28T15:53,Obsidian-second-brain,Index-first reading and MCP critiques,/effort,fable,8,372173,2.4753,2.4753,0.424
 1f6e8b89,2026-10-28T16:03,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,7,353293,2.4184,2.4184,0.3593
+6476a796,2026-10-28T16:06,Obsidian-second-brain,Index-first reading and MCP disagreements,,fable,6,336815,1.7456,1.7456,0.4534
 3a86c9db,2026-10-29T14:48,home,Claude telemetry,session-metrics:session-metrics /plugin,sonnet,40,4436259,2.6183,0.0,0.0
 43ca4bbe,2026-10-30T00:36,.claude,Voicebox MCP server setup,/mcp,fable,15,1261484,2.6729,2.3523,0.0
 dde64669,2026-10-30T08:11,Obsidian-second-brain,Orphan nodes cleanup,claude-obsidian:wiki-ingest /claude-obsidian:wiki-lint,opus,129,24288319,23.7193,0.0,0.0
@@ -73,6 +71,8 @@ aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase grap
 2138baec,2026-11-11T13:10,Obsidian-second-brain,Weekly vault check,,opus,47,5291748,5.0585,0.0,0.0
 475e331a,2026-11-11T13:21,Obsidian-second-brain,Graphify update and nightly-ingest check,graphify,opus,45,5882193,9.8416,0.0,3.5348
 fb9f0315,2026-11-11T22:34,Obsidian-second-brain,Scheduled jobs on the iMac,,opus,10,979992,2.278,0.0,0.0
+c4c4242d,2026-11-11T22:38,Obsidian-second-brain,Nightly ingest 10 November incident,,opus,8,842223,1.7305,0.0,0.0
+f21d4d78,2026-11-12T14:06,Obsidian-second-brain,Staging wiki Maps.base,,opus,10,934098,1.7183,0.0,0.0
 eea93779,2026-11-19T23:14,tech-briefs,,context-handoff:handoff-resume anthropic-skills:adhd-clear-steps,opus,72,13577131,4.5661,0.0,0.0
 0f2fbc2a,2026-11-20T00:04,tech-briefs,,context-handoff:handoff-save,opus,48,7943943,2.7163,0.0,0.0
 d72a13cb,2026-11-20T00:30,tech-briefs,Voice assistant handoff continuation,/anthropic-skills:be-more-ambitious context-handoff:handoff-save,opus,113,21929824,8.3224,0.0,0.8526
