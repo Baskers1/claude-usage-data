@@ -1,5 +1,4 @@
 hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens,requests,cost_usd
-2026-10-01T23,.claude,opus,8,974,331272,1113901,4,2.8925
 2026-10-02T18,.claude,opus,38,6767,289092,5497936,19,3.5478
 2026-10-03T12,.claude,opus,8,1824,277271,918635,4,2.4384
 2026-10-04T09,.claude,opus,12,1917,274796,1478555,6,2.5325
@@ -318,10 +317,6 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-11-29T07,assistant,opus,72,11499,16584,7686424,36,1.9002
 2026-11-29T09,assistant,opus,16,3228,93049,980123,8,1.005
 2026-11-29T10,assistant,opus,4,721,164,278360,2,0.0714
-2026-11-29T13,Obsidian-second-brain,opus,79831,3027,0,0,1,0.3799
-2026-11-29T13,Obsidian-second-brain,sonnet,16,2827,68445,532306,7,0.3534
-2026-11-29T23,Obsidian-second-brain,opus,79336,2637,0,0,1,0.3701
-2026-11-29T23,Obsidian-second-brain,sonnet,10,2386,65907,301429,4,0.3165
 2026-11-30T00,.claude,haiku,36,6556,160284,1442039,18,0.0833
 2026-11-30T00,.claude,opus,4,1884,3772,213150,2,0.1105
 2026-11-30T00,.claude,sonnet,42,6930,304077,1382805,21,1.424
@@ -335,8 +330,6 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-11-30T10,assistant,opus,379092,209840,629363,33112088,123,16.3749
 2026-11-30T11,assistant,opus,10,2449,2622,2077224,5,0.4854
 2026-11-30T12,assistant,opus,24,8327,13348,4690925,11,1.2116
-2026-11-30T13,Obsidian-second-brain,opus,219848,12621,0,0,2,1.1318
-2026-11-30T13,Obsidian-second-brain,sonnet,30,13232,121935,1259020,12,0.742
 2026-11-30T13,assistant,opus,8,2029,86373,405965,4,0.8128
 2026-11-30T14,assistant,opus,20,6283,109376,1317717,10,1.2643
 2026-11-30T15,assistant,opus,108,34163,345475,7727652,53,4.993

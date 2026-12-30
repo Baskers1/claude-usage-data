@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-dd5a1116,2026-10-01T23:20,.claude,Agent-reach skills add,/plugin /agent-reach,opus,4,1446155,2.8925,0.0,0.0
 92110979,2026-10-02T18:36,.claude,Dashboard design skill installation,,opus,19,5793833,3.5478,0.0,0.0
 f99a2b49,2026-10-03T12:58,.claude,ai-os-maps-guide installation,,opus,4,1197738,2.4384,0.0,0.0
 f244b9c0,2026-10-04T09:57,.claude,Health-auto-export-server clone,,opus,10,2984009,2.815,0.0,0.0
@@ -64,6 +63,7 @@ dd0c887e,2026-11-09T09:06,home,Linux VM for running repo tests,cua-sandboxes,opu
 a69bdae6,2026-11-10T16:31,Obsidian-second-brain,Routine-notes skipped deletion,superpowers:systematic-debugging,opus,31,3654172,4.9931,0.0,0.0
 a6931dcd,2026-11-10T17:03,Obsidian-second-brain,Done workflow to memory folder,graphify context-handoff:handoff-save,opus,258,38233139,52.2348,0.0,35.0944
 f8e8fa68,2026-11-10T23:45,Obsidian-second-brain,Graphify codebase graph,/graphify handoff-productivity:session-handoff,opus,172,23696660,28.1515,0.0,10.3662
+146256ba,2026-11-11T00:56,dashboards-source,Graphify codebase graph,/graphify,opus,10,1076967,1.5835,0.0,0.0
 3ec896ef,2026-11-11T08:50,dashboards,Graphify codebase graph,/graphify,opus,44,5543141,9.6075,0.0,5.0371
 aff552de,2026-11-11T11:56,dashboards-efficiency-scrapekit,Graphify codebase graph,/graphify handoff-productivity:cs-handoff-author,opus,165,26160741,29.0265,0.0,9.8907
 2138baec,2026-11-11T13:10,Obsidian-second-brain,Weekly vault check,,opus,47,5291748,5.0585,0.0,0.0
@@ -108,7 +108,6 @@ c241fb63,2026-11-28T12:23,assistant,Quentin: use messaging apps and other Mac ap
 784f72d7,2026-11-28T14:38,assistant,Explore BagiBagi Z01 badge for Quentin,context-handoff:handoff-save /handoff-productivity:cs-handoff,opus,467,101669167,42.764,0.0,3.6538
 f68f82db,2026-11-28T15:33,assistant,E87 Ebadge Quentin integration,,opus,30,3936997,4.5846,0.0,0.0
 a2de16f8,2026-11-30T08:57,assistant,Lint wiki review,claude-obsidian:wiki-lint context-handoff:handoff-save,opus,91,17408916,7.3923,0.0,0.0
-3d2a3b0e,2026-11-30T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,14,1626686,1.8738,0.0,0.0
 accc2e98,2026-11-30T15:51,assistant,resume from handoff,handoff:pickup superpowers:systematic-debugging,opus,317,72026861,31.9702,0.0,0.0
 8c79d335,2026-11-30T23:30,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,11,1301445,1.674,0.0,0.0
 300438a5,2026-12-01T09:10,assistant,Quentin calendar search bug,superpowers:systematic-debugging,opus,20,3102599,1.8656,0.0,0.0
@@ -124,6 +123,7 @@ b0cd8e0f,2026-12-01T23:19,.claude,Hindsight installation,/i-have-adhd:i-have-adh
 dfbb1ef4,2026-12-07T22:46,assistant,start phase 2 of the next powers plan,context-handoff:handoff-save /be-more-ambitious:be-more-ambitious,opus,171,31425870,10.1608,0.0,2.0672
 93e25074,2026-12-09T14:20,assistant,E87 Ebadge Quentin integration,/handoff:save,opus,80,15540076,7.9897,0.0,0.0
 eef9eb89,2026-12-10T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,15,1879208,2.0152,0.0,0.0
+8f0003f5,2026-12-11T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,12,1294630,1.6502,0.0,0.0
 e430b211,2026-12-13T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,21,2608966,2.0697,0.0,0.0
 95775a00,2026-12-14T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,16,1973161,1.8453,0.0,0.0
 e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,249,51914837,19.6994,0.0,0.0
