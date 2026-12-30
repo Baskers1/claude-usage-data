@@ -1,5 +1,5 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-dd5a1116,2026-10-01T12:07,.claude,Agent-reach skills add,/plugin /agent-reach,opus,72,23316619,12.5841,0.0,0.0
+dd5a1116,2026-10-01T21:05,.claude,Agent-reach skills add,/plugin /agent-reach,opus,45,15444405,8.5811,0.0,0.0
 92110979,2026-10-02T18:36,.claude,Dashboard design skill installation,,opus,19,5793833,3.5478,0.0,0.0
 f99a2b49,2026-10-03T12:58,.claude,ai-os-maps-guide installation,,opus,4,1197738,2.4384,0.0,0.0
 f244b9c0,2026-10-04T09:57,.claude,Health-auto-export-server clone,,opus,10,2984009,2.815,0.0,0.0
