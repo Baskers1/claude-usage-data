@@ -1,5 +1,4 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-f99a2b49,2026-10-03T12:58,.claude,ai-os-maps-guide installation,,opus,4,1197738,2.4384,0.0,0.0
 f244b9c0,2026-10-04T09:57,.claude,Health-auto-export-server clone,,opus,10,2984009,2.815,0.0,0.0
 287509e1,2026-10-04T10:12,.claude,Health auto export MCP server,,opus,14,4264531,3.0909,0.0,0.0
 e7569562,2026-10-04T10:19,.claude,npm run build,/reload-plugins /plugin,opus,121,50437560,27.4118,0.0,0.0
@@ -125,6 +124,7 @@ eef9eb89,2026-12-10T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opu
 8f0003f5,2026-12-11T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,12,1294630,1.6502,0.0,0.0
 e430b211,2026-12-13T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,21,2608966,2.0697,0.0,0.0
 95775a00,2026-12-14T13:00,Obsidian-second-brain,,claude-obsidian:wiki-ingest,opus,16,1973161,1.8453,0.0,0.0
+325b4899,2026-12-16T08:55,assistant,E87 Ebadge Quentin integration,handoff:pickup,opus,23,2963155,1.4543,0.0,0.0
 e914fd3d,2026-12-16T09:14,assistant,E87 Ebadge Quentin integration,/handoff-productivity:cs-handoff,opus,249,51914837,19.6994,0.0,0.0
 12d4a334,2026-12-16T15:22,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,/be-more-ambitious:be-more-ambitious /handoff-productivity:cs-handoff,opus,86,16025220,8.212,0.0,0.4212
 d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-handoff:handoff-save,opus,134,23232388,8.7389,0.0,2.827
