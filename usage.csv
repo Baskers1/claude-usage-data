@@ -341,7 +341,6 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-01T23,.claude,haiku,50,11090,290692,2874772,25,0.4192
 2026-12-01T23,.claude,opus,14,4916,136666,527560,7,1.2972
 2026-12-01T23,.claude,sonnet,12,3442,161941,404641,6,0.7227
-2026-12-01T23,Obsidian-second-brain,sonnet,36,9368,86720,1352089,17,0.5758
 2026-12-01T23,assistant,opus,213323,32123,411233,5835504,28,5.9484
 2026-12-02T00,.claude,haiku,34,9117,21566,2451221,17,0.1669
 2026-12-02T00,.claude,sonnet,2,722,125306,26637,1,0.5111
@@ -350,7 +349,6 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-02T10,.claude,sonnet,52,19412,240997,2384727,23,1.3967
 2026-12-02T11,.claude,haiku,12,2073,5543,966423,6,0.0591
 2026-12-02T12,assistant,opus,212,41626,433565,14520875,102,7.2061
-2026-12-02T13,Obsidian-second-brain,sonnet,32,8311,85016,1329721,16,0.5562
 2026-12-02T14,assistant,opus,70,14746,117251,4985776,35,2.2304
 2026-12-02T15,.claude,haiku,50,18263,154733,2066798,25,0.0817
 2026-12-02T15,.claude,opus,16,3433,55828,605533,8,0.6365
@@ -362,7 +360,6 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-02T17,.claude,haiku,176,47295,626091,7214219,85,0.4442
 2026-12-02T17,.claude,opus,2,714,69273,93697,1,0.5872
 2026-12-02T17,.claude,sonnet,8,1242,75744,216428,4,0.3371
-2026-12-02T23,Obsidian-second-brain,sonnet,10,1805,77965,223545,4,0.3523
 2026-12-03T13,Obsidian-second-brain,sonnet,8,1777,67799,244500,4,0.3134
 2026-12-03T14,.claude,haiku,10,1845,79668,302243,5,0.0199
 2026-12-03T14,Obsidian-second-brain,opus,4,3261,318917,312909,2,2.6792
@@ -516,3 +513,5 @@ hour,project,model,input_tokens,output_tokens,cache_write_tokens,cache_read_toke
 2026-12-28T23,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,fable,34,474,95131,173548,2,1.97
 2026-12-29T13,Obsidian-second-brain,opus,63505,1590,0,0,1,0.2858
 2026-12-29T13,Obsidian-second-brain,sonnet,22,5678,66340,599327,9,0.2826
+2027-01-02T13,Obsidian-second-brain,opus,55224,1348,0,0,1,0.2479
+2027-01-02T13,Obsidian-second-brain,sonnet,12,1158,41546,225413,4,0.138

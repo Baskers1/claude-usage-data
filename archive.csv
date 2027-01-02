@@ -328,3 +328,5 @@ day,project,model,confidence,input,cw5m,cw1h,cache_read,output,requests,cost_usd
 2026-12-28,Volumes-Creator-SSD-DJI-Video-Downloads-Mallorca-Sept-2026-Holiday,claude-opus-5-6,Measured,221261,2155,1907035,39344473,314079,168,30.3026,0
 2026-12-29,Obsidian-second-brain,claude-opus-5-6,Measured,63505,0,0,0,1590,1,0.2858,0
 2026-12-29,Obsidian-second-brain,claude-sonnet-5-6,Measured,22,66340,0,599327,5678,9,0.2826,0
+2027-01-02,Obsidian-second-brain,claude-opus-5-6,Measured,55224,0,0,0,1348,1,0.2479,0
+2027-01-02,Obsidian-second-brain,claude-sonnet-5-6,Measured,12,41546,0,225413,1158,4,0.138,0
