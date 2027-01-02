@@ -1,6 +1,5 @@
 session,start,project,name,label,main_model,requests,tokens,cost_usd,fable_usd,subagent_usd
-287509e1,2026-10-04T10:12,.claude,Health auto export MCP server,,opus,14,4264531,3.0909,0.0,0.0
-e7569562,2026-10-04T10:19,.claude,npm run build,/reload-plugins /plugin,opus,121,50437560,27.4118,0.0,0.0
+e7569562,2026-10-05T09:20,.claude,npm run build,/reload-plugins /plugin,opus,102,44556199,23.9342,0.0,0.0
 a145bf45,2026-10-07T09:50,.claude,Claude skills installation,/reload-plugins /reload-skills,opus,51,18512396,7.1903,0.0,0.0
 9f6d46b0,2026-10-07T10:52,.claude,cua.ai driver installation,/archcore:init /reload-skills,opus,23,7959677,4.5127,0.0,0.0
 46f26e40,2026-10-07T11:03,.claude,CUA driver,/reload-skills /reload-plugins,opus,21,7161650,4.0241,0.0,0.0
@@ -130,6 +129,7 @@ d5529b0b,2026-12-16T15:48,assistant,E87 Ebadge Quentin integration,context-hando
 e9fc0f1e,2026-12-16T16:37,assistant,/be-more-ambitious:be-more-ambitious Have noticed when usin.,context-handoff:handoff-resume,opus,96,13936387,7.7049,0.0,0.0
 4fe77044,2026-12-16T16:47,assistant,E87 Ebadge Quentin integration,/be-more-ambitious:be-more-ambitious context-handoff:handoff-save,opus,153,29378601,11.3169,0.0,2.9318
 d2871817,2026-12-17T08:00,assistant,Artifact board session,,opus,22,2824893,1.382,0.0,0.0
+ca4942a2,2026-12-17T08:25,assistant,Artifact board session,,opus,20,2580129,1.3515,0.0,0.0
 482873af,2026-12-17T08:42,assistant,Artifact board session,superpowers:systematic-debugging context-handoff:handoff-save,opus,63,9924817,3.488,0.0,0.0
 e2961947,2026-12-17T09:19,assistant,Artifact board session,,opus,84,13502765,6.9577,0.0,0.0
 011a2d98,2026-12-17T11:42,assistant,Phone Talk button stops Quentin mid-answer,,opus,36,5642469,3.1327,0.0,0.0
